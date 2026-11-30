@@ -15,7 +15,7 @@
     <link rel="stylesheet" type="text/css" href="../../../../../_static/graphviz.css?v=4ae1632d" />
     <link rel="stylesheet" type="text/css" href="../../../../../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../../../../../_static/styles/furo-extensions.css?v=8dab3a3b" />
-    <link rel="stylesheet" type="text/css" href="../../../../../_static/custom.css?v=e473de32" />
+    <link rel="stylesheet" type="text/css" href="../../../../../_static/custom.css?v=e7d56144" />
     
     
 
@@ -24,62 +24,31 @@
   body {
     --color-code-background: #f2f2f2;
   --color-code-foreground: #1e1e1e;
-  --color-brand-primary: #3A94D8;
-  --color-brand-content: #2E7DB8;
-  --color-admonition-title--note: #3A94D8;
-  --color-admonition-title-background--note: rgba(58, 148, 216, 0.12);
-  --color-admonition-title--tip: #1F9D7A;
-  --color-admonition-title-background--tip: rgba(31, 157, 122, 0.12);
-  --font-stack: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-stack--monospace: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace;
+  --color-brand-primary: #4A90D9;
+  --color-brand-content: #4A90D9;
+  --font-stack: Inter, sans-serif;
+  --font-stack--monospace: JetBrains Mono, monospace;
   
   }
   @media not print {
     body[data-theme="dark"] {
       --color-code-background: #202020;
   --color-code-foreground: #d0d0d0;
-  --color-brand-primary: #6BB6EB;
-  --color-brand-content: #7CC0EE;
-  --color-admonition-title--note: #6BB6EB;
-  --color-admonition-title-background--note: rgba(107, 182, 235, 0.14);
-  --color-admonition-title--tip: #4AC4A0;
-  --color-admonition-title-background--tip: rgba(74, 196, 160, 0.14);
+  --color-brand-primary: #6BAAD9;
+  --color-brand-content: #6BAAD9;
   
     }
     @media (prefers-color-scheme: dark) {
       body:not([data-theme="light"]) {
         --color-code-background: #202020;
   --color-code-foreground: #d0d0d0;
-  --color-brand-primary: #6BB6EB;
-  --color-brand-content: #7CC0EE;
-  --color-admonition-title--note: #6BB6EB;
-  --color-admonition-title-background--note: rgba(107, 182, 235, 0.14);
-  --color-admonition-title--tip: #4AC4A0;
-  --color-admonition-title-background--tip: rgba(74, 196, 160, 0.14);
+  --color-brand-primary: #6BAAD9;
+  --color-brand-content: #6BAAD9;
   
       }
     }
   }
-</style>
-
-
-
-
-
-
-<meta name="description" content="Modular open-source platform for 3D molecular generation (diffusion, flow matching, SBDD, conformers, transition states, spectra), property prediction, and automated evaluation across 35+ architectures." />
-<meta name="keywords" content="MolCraftDiffusion, 3D molecular generation, molecular design, diffusion models, flow matching, structure-based drug design, SBDD, conformer generation, transition state generation, equivariant neural networks, inverse design, computational chemistry, cheminformatics, drug discovery, PyTorch Geometric" />
-<meta property="og:site_name" content="MolCraftDiffusion" />
-<meta property="og:type" content="website" />
-<meta property="og:title" content="MolecularDiffusion.data.component.diffpharma_data — MolCraftDiffusion" />
-<meta property="og:description" content="Modular open-source platform for 3D molecular generation (diffusion, flow matching, SBDD, conformers, transition states, spectra), property prediction, and automated evaluation across 35+ architectures." />
-<meta property="og:url" content="https://preghosh.github.io/MolCraftDiffusion/autoapi/MolecularDiffusion/data/component/diffpharma_data/index.html" />
-<meta property="og:image" content="https://raw.githubusercontent.com/pregHosh/MolCraftDiffusion/main/images/overview.png" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="MolecularDiffusion.data.component.diffpharma_data — MolCraftDiffusion" />
-<meta name="twitter:description" content="Modular open-source platform for 3D molecular generation (diffusion, flow matching, SBDD, conformers, transition states, spectra), property prediction, and automated evaluation across 35+ architectures." />
-<meta name="twitter:image" content="https://raw.githubusercontent.com/pregHosh/MolCraftDiffusion/main/images/overview.png" />
-</head>
+</style></head>
   <body>
     
     <script>
@@ -217,7 +186,7 @@
           <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
         </button>
       </div>
-      <label class="toc-overlay-icon toc-header-icon no-toc" for="__toc">
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
         <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
       </label>
     </div>
@@ -241,7 +210,6 @@
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="../../../../../installation.html">Installation</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../../../architectures.html">Model Architectures</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../../config_templates.html">Configuration Templates</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Model Zoo</span></p>
 <ul>
@@ -255,24 +223,35 @@
 <li class="toctree-l1"><a class="reference internal" href="../../../../../model_zoo/data.html">Using Zoo Datasets</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../../../model_zoo/registering.html">Registering Your Own Model</a></li>
 </ul>
-<p class="caption" role="heading"><span class="caption-text">Tutorials &amp; Guides</span></p>
+<p class="caption" role="heading"><span class="caption-text">Tutorials</span></p>
 <ul>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../../../../tutorials/index.html">Tutorials</a><input aria-label="Toggle navigation of Tutorials" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../../../tutorials/00_data_preparation.html">Tutorial 0: Data Preparation &amp; Management</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../../../tutorials/01_training_diffusion.html">Tutorial 1: Training a Diffusion &amp; Generative Model</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../../../tutorials/02_training_regressor.html">Tutorial 2: Training a Property Predictor (Regressor / Classifier)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../../tutorials/01_training_diffusion.html">Tutorial 1: Training a Diffusion Model</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../../tutorials/02_training_regressor.html">Tutorial 2: Training a Regressor Model</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../../../tutorials/03_training_guidance.html">Tutorial 3: Training a Time-Aware Guidance Model</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../../../tutorials/04_finetuning.html">Tutorial 4: Fine-Tuning &amp; Adaptation</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../../../tutorials/05_generation_overview.html">Tutorial 5: Generation Overview</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../../tutorials/04_finetuning.html">Tutorial 4: Fine-Tuning a Diffusion Model</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../../tutorials/05_generation_overview.html">Tutorial 5: Molecule Generation Overview</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../../../tutorials/06_structure_guided.html">Tutorial 6: Structure-Guided Generation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../../../tutorials/07_property_directed.html">Tutorial 7: Property-Directed Generation</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../../../tutorials/08_eval_predict.html">Tutorial 8: Prediction &amp; Evaluation Modes</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../../tutorials/08_eval_predict.html">Tutorial 8: Prediction and Evaluation Modes</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../../../tutorials/09_analyze.html">Tutorial 9: Analyse Module - 3D Molecular Structure Analysis</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../../../tutorials/10_generation_sweeps.html">Tutorial 10: Generation Parameter Sweeps</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../../../tutorials/11_zoo_and_multi_arch.html">Tutorial 11: Model Zoo &amp; Multi-Architecture Workflows</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../../../../workflows/index.html">Workflows</a><input aria-label="Toggle navigation of Workflows" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Applications</span></p>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../../../applications/index.html">Applications</a><input aria-label="Toggle navigation of Applications" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../../../applications/local_chemical_space.html">Application: Local Chemical Space Exploration</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../../applications/library_design.html">Application: Library Design with Structure-Directed Generation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../../applications/inverse_design.html">Application: Inverse Design</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Workflows</span></p>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../../../workflows/index.html">Workflows</a><input aria-label="Toggle navigation of Workflows" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../../../workflows/generate_and_filter.html">Workflow Example: Generate and Filter</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../../../workflows/transfer_learning.html">Workflow Example: Transfer Learning and Generate</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../../../workflows/conditioned_generation.html">Workflow Example: Conditioned Generation</a></li>
@@ -280,14 +259,12 @@
 <li class="toctree-l2"><a class="reference internal" href="../../../../../workflows/visualization.html">Workflow: Visualise the Generated Chemical Space</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../../../../applications/index.html">Applications</a><input aria-label="Toggle navigation of Applications" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l2"><a class="reference internal" href="../../../../../applications/local_chemical_space.html">Application: Local Chemical Space Exploration</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../../../applications/library_design.html">Application: Library Design with Structure-Directed Generation</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../../../../applications/inverse_design.html">Application: Inverse Design</a></li>
 </ul>
-</li>
+<p class="caption" role="heading"><span class="caption-text">Configuration Templates</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../../../config_templates.html">Configuration Templates</a></li>
 </ul>
-<p class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
 <ul class="current">
 <li class="toctree-l1 current has-children"><a class="reference internal" href="../../../../../api.html">API Reference</a><input aria-label="Toggle navigation of API Reference" checked="" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
 <li class="toctree-l2 current has-children"><a class="reference internal" href="../../../index.html">MolecularDiffusion</a><input aria-label="Toggle navigation of MolecularDiffusion" checked="" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
@@ -308,11 +285,11 @@
 </ul>
 </li>
 <li class="toctree-l3 has-children"><a class="reference internal" href="../../../core/index.html">MolecularDiffusion.core</a><input aria-label="Toggle navigation of MolecularDiffusion.core" class="toctree-checkbox" id="toctree-checkbox-9" name="toctree-checkbox-9" role="switch" type="checkbox"/><label for="toctree-checkbox-9"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l4"><a class="reference internal" href="../../../core/checkpoint/index.html">MolecularDiffusion.core.checkpoint</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../../core/core/index.html">MolecularDiffusion.core.core</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../../core/engine/index.html">MolecularDiffusion.core.engine</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../../core/engine_lightning/index.html">MolecularDiffusion.core.engine_lightning</a></li>
 <li class="toctree-l4 has-children"><a class="reference internal" href="../../../core/lightning_callbacks/index.html">MolecularDiffusion.core.lightning_callbacks</a><input aria-label="Toggle navigation of MolecularDiffusion.core.lightning_callbacks" class="toctree-checkbox" id="toctree-checkbox-10" name="toctree-checkbox-10" role="switch" type="checkbox"/><label for="toctree-checkbox-10"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l5"><a class="reference internal" href="../../../core/lightning_callbacks/ema_callback/index.html">MolecularDiffusion.core.lightning_callbacks.ema_callback</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../../../core/lightning_callbacks/generative_eval_callback/index.html">MolecularDiffusion.core.lightning_callbacks.generative_eval_callback</a></li>
 </ul>
 </li>
@@ -339,39 +316,10 @@
 <li class="toctree-l5"><a class="reference internal" href="../pmdm_data/index.html">MolecularDiffusion.data.component.pmdm_data</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../pointcloud/index.html">MolecularDiffusion.data.component.pointcloud</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../reaction_data/index.html">MolecularDiffusion.data.component.reaction_data</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../shepherd2/index.html">MolecularDiffusion.data.component.shepherd2</a></li>
 </ul>
 </li>
 <li class="toctree-l4"><a class="reference internal" href="../../dataloader/index.html">MolecularDiffusion.data.dataloader</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../dataset/index.html">MolecularDiffusion.data.dataset</a></li>
-<li class="toctree-l4 has-children"><a class="reference internal" href="../../datasets/index.html">MolecularDiffusion.data.datasets</a><input aria-label="Toggle navigation of MolecularDiffusion.data.datasets" class="toctree-checkbox" id="toctree-checkbox-13" name="toctree-checkbox-13" role="switch" type="checkbox"/><label for="toctree-checkbox-13"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l5"><a class="reference internal" href="../../datasets/dataset/index.html">MolecularDiffusion.data.datasets.dataset</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../datasets/graph3d_dataset/index.html">MolecularDiffusion.data.datasets.graph3d_dataset</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../datasets/pointcloud/index.html">MolecularDiffusion.data.datasets.pointcloud</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../datasets/reaction_data/index.html">MolecularDiffusion.data.datasets.reaction_data</a></li>
-</ul>
-</li>
-<li class="toctree-l4 has-children"><a class="reference internal" href="../../features/index.html">MolecularDiffusion.data.features</a><input aria-label="Toggle navigation of MolecularDiffusion.data.features" class="toctree-checkbox" id="toctree-checkbox-14" name="toctree-checkbox-14" role="switch" type="checkbox"/><label for="toctree-checkbox-14"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l5"><a class="reference internal" href="../../features/feature/index.html">MolecularDiffusion.data.features.feature</a></li>
-</ul>
-</li>
-<li class="toctree-l4 has-children"><a class="reference internal" href="../../integrations/index.html">MolecularDiffusion.data.integrations</a><input aria-label="Toggle navigation of MolecularDiffusion.data.integrations" class="toctree-checkbox" id="toctree-checkbox-15" name="toctree-checkbox-15" role="switch" type="checkbox"/><label for="toctree-checkbox-15"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l5"><a class="reference internal" href="../../integrations/apo2mol_data/index.html">MolecularDiffusion.data.integrations.apo2mol_data</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../integrations/diffdec_data/index.html">MolecularDiffusion.data.integrations.diffdec_data</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../integrations/diffint_data/index.html">MolecularDiffusion.data.integrations.diffint_data</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../integrations/diffint_prep/index.html">MolecularDiffusion.data.integrations.diffint_prep</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../integrations/diffpharma_data/index.html">MolecularDiffusion.data.integrations.diffpharma_data</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../integrations/diffpharma_prep/index.html">MolecularDiffusion.data.integrations.diffpharma_prep</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../integrations/diffsbdd_data/index.html">MolecularDiffusion.data.integrations.diffsbdd_data</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../integrations/enscond_data/index.html">MolecularDiffusion.data.integrations.enscond_data</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../integrations/goflow_data/index.html">MolecularDiffusion.data.integrations.goflow_data</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../integrations/kgdiff_data/index.html">MolecularDiffusion.data.integrations.kgdiff_data</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../integrations/oareactdiff_data/index.html">MolecularDiffusion.data.integrations.oareactdiff_data</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../integrations/pharmacophore/index.html">MolecularDiffusion.data.integrations.pharmacophore</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../integrations/pmdm_data/index.html">MolecularDiffusion.data.integrations.pmdm_data</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../integrations/shepherd2/index.html">MolecularDiffusion.data.integrations.shepherd2</a></li>
-</ul>
-</li>
 <li class="toctree-l4"><a class="reference internal" href="../../lightning_data_module/index.html">MolecularDiffusion.data.lightning_data_module</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../valency_tables/index.html">MolecularDiffusion.data.valency_tables</a></li>
 </ul>
@@ -379,16 +327,14 @@
 <li class="toctree-l3"><a class="reference internal" href="../../../device/index.html">MolecularDiffusion.device</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../../molcraftdiff/index.html">MolecularDiffusion.molcraftdiff</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../../optional/index.html">MolecularDiffusion.optional</a></li>
-<li class="toctree-l3 has-children"><a class="reference internal" href="../../../runmodes/index.html">MolecularDiffusion.runmodes</a><input aria-label="Toggle navigation of MolecularDiffusion.runmodes" class="toctree-checkbox" id="toctree-checkbox-16" name="toctree-checkbox-16" role="switch" type="checkbox"/><label for="toctree-checkbox-16"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l4 has-children"><a class="reference internal" href="../../../runmodes/analyze/index.html">MolecularDiffusion.runmodes.analyze</a><input aria-label="Toggle navigation of MolecularDiffusion.runmodes.analyze" class="toctree-checkbox" id="toctree-checkbox-17" name="toctree-checkbox-17" role="switch" type="checkbox"/><label for="toctree-checkbox-17"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3 has-children"><a class="reference internal" href="../../../runmodes/index.html">MolecularDiffusion.runmodes</a><input aria-label="Toggle navigation of MolecularDiffusion.runmodes" class="toctree-checkbox" id="toctree-checkbox-13" name="toctree-checkbox-13" role="switch" type="checkbox"/><label for="toctree-checkbox-13"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l4 has-children"><a class="reference internal" href="../../../runmodes/analyze/index.html">MolecularDiffusion.runmodes.analyze</a><input aria-label="Toggle navigation of MolecularDiffusion.runmodes.analyze" class="toctree-checkbox" id="toctree-checkbox-14" name="toctree-checkbox-14" role="switch" type="checkbox"/><label for="toctree-checkbox-14"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l5"><a class="reference internal" href="../../../runmodes/analyze/compare_to_optimized/index.html">MolecularDiffusion.runmodes.analyze.compare_to_optimized</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../../../runmodes/analyze/compute_metrics/index.html">MolecularDiffusion.runmodes.analyze.compute_metrics</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../../../runmodes/analyze/conformer_metrics/index.html">MolecularDiffusion.runmodes.analyze.conformer_metrics</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../../runmodes/analyze/dock_library/index.html">MolecularDiffusion.runmodes.analyze.dock_library</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../../../runmodes/analyze/docking/index.html">MolecularDiffusion.runmodes.analyze.docking</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../../../runmodes/analyze/druglike/index.html">MolecularDiffusion.runmodes.analyze.druglike</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../../../runmodes/analyze/featurize/index.html">MolecularDiffusion.runmodes.analyze.featurize</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../../runmodes/analyze/property_bias/index.html">MolecularDiffusion.runmodes.analyze.property_bias</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../../../runmodes/analyze/similarity3d/index.html">MolecularDiffusion.runmodes.analyze.similarity3d</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../../../runmodes/analyze/ssl3d_embed/index.html">MolecularDiffusion.runmodes.analyze.ssl3d_embed</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../../../runmodes/analyze/uma_embeddings/index.html">MolecularDiffusion.runmodes.analyze.uma_embeddings</a></li>
@@ -397,14 +343,14 @@
 <li class="toctree-l5"><a class="reference internal" href="../../../runmodes/analyze/xyz2mol/index.html">MolecularDiffusion.runmodes.analyze.xyz2mol</a></li>
 </ul>
 </li>
-<li class="toctree-l4 has-children"><a class="reference internal" href="../../../runmodes/generate/index.html">MolecularDiffusion.runmodes.generate</a><input aria-label="Toggle navigation of MolecularDiffusion.runmodes.generate" class="toctree-checkbox" id="toctree-checkbox-18" name="toctree-checkbox-18" role="switch" type="checkbox"/><label for="toctree-checkbox-18"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l4 has-children"><a class="reference internal" href="../../../runmodes/generate/index.html">MolecularDiffusion.runmodes.generate</a><input aria-label="Toggle navigation of MolecularDiffusion.runmodes.generate" class="toctree-checkbox" id="toctree-checkbox-15" name="toctree-checkbox-15" role="switch" type="checkbox"/><label for="toctree-checkbox-15"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l5"><a class="reference internal" href="../../../runmodes/generate/sweep/index.html">MolecularDiffusion.runmodes.generate.sweep</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../../../runmodes/generate/tasks_conformer/index.html">MolecularDiffusion.runmodes.generate.tasks_conformer</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../../../runmodes/generate/tasks_gcdm_optimize/index.html">MolecularDiffusion.runmodes.generate.tasks_gcdm_optimize</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../../../runmodes/generate/tasks_generate/index.html">MolecularDiffusion.runmodes.generate.tasks_generate</a></li>
 </ul>
 </li>
-<li class="toctree-l4 has-children"><a class="reference internal" href="../../../runmodes/train/index.html">MolecularDiffusion.runmodes.train</a><input aria-label="Toggle navigation of MolecularDiffusion.runmodes.train" class="toctree-checkbox" id="toctree-checkbox-19" name="toctree-checkbox-19" role="switch" type="checkbox"/><label for="toctree-checkbox-19"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l4 has-children"><a class="reference internal" href="../../../runmodes/train/index.html">MolecularDiffusion.runmodes.train</a><input aria-label="Toggle navigation of MolecularDiffusion.runmodes.train" class="toctree-checkbox" id="toctree-checkbox-16" name="toctree-checkbox-16" role="switch" type="checkbox"/><label for="toctree-checkbox-16"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l5"><a class="reference internal" href="../../../runmodes/train/data/index.html">MolecularDiffusion.runmodes.train.data</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../../../runmodes/train/eval/index.html">MolecularDiffusion.runmodes.train.eval</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../../../runmodes/train/logger/index.html">MolecularDiffusion.runmodes.train.logger</a></li>
@@ -421,15 +367,7 @@
 </li>
 </ul>
 </li>
-<li class="toctree-l3 has-children"><a class="reference internal" href="../../../utils/index.html">MolecularDiffusion.utils</a><input aria-label="Toggle navigation of MolecularDiffusion.utils" class="toctree-checkbox" id="toctree-checkbox-20" name="toctree-checkbox-20" role="switch" type="checkbox"/><label for="toctree-checkbox-20"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l4 has-children"><a class="reference internal" href="../../../utils/chem/index.html">MolecularDiffusion.utils.chem</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.chem" class="toctree-checkbox" id="toctree-checkbox-21" name="toctree-checkbox-21" role="switch" type="checkbox"/><label for="toctree-checkbox-21"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l5"><a class="reference internal" href="../../../utils/chem/conformer_pool/index.html">MolecularDiffusion.utils.chem.conformer_pool</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../../utils/chem/geom_analyzer/index.html">MolecularDiffusion.utils.chem.geom_analyzer</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../../utils/chem/molgraph_utils/index.html">MolecularDiffusion.utils.chem.molgraph_utils</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../../utils/chem/sascore/index.html">MolecularDiffusion.utils.chem.sascore</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../../utils/chem/smilify/index.html">MolecularDiffusion.utils.chem.smilify</a></li>
-</ul>
-</li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="../../../utils/index.html">MolecularDiffusion.utils</a><input aria-label="Toggle navigation of MolecularDiffusion.utils" class="toctree-checkbox" id="toctree-checkbox-17" name="toctree-checkbox-17" role="switch" type="checkbox"/><label for="toctree-checkbox-17"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l4"><a class="reference internal" href="../../../utils/comm/index.html">MolecularDiffusion.utils.comm</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../../utils/conformer_pool/index.html">MolecularDiffusion.utils.conformer_pool</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../../utils/diffusion_utils/index.html">MolecularDiffusion.utils.diffusion_utils</a></li>
@@ -440,34 +378,15 @@
 <li class="toctree-l4"><a class="reference internal" href="../../../utils/geom_metrics/index.html">MolecularDiffusion.utils.geom_metrics</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../../utils/geom_stability/index.html">MolecularDiffusion.utils.geom_stability</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../../utils/geom_utils/index.html">MolecularDiffusion.utils.geom_utils</a></li>
-<li class="toctree-l4 has-children"><a class="reference internal" href="../../../utils/geometry/index.html">MolecularDiffusion.utils.geometry</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.geometry" class="toctree-checkbox" id="toctree-checkbox-22" name="toctree-checkbox-22" role="switch" type="checkbox"/><label for="toctree-checkbox-22"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l5"><a class="reference internal" href="../../../utils/geometry/geom_constant/index.html">MolecularDiffusion.utils.geometry.geom_constant</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../../utils/geometry/geom_utils/index.html">MolecularDiffusion.utils.geometry.geom_utils</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../../utils/geometry/shape_measure/index.html">MolecularDiffusion.utils.geometry.shape_measure</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../../utils/geometry/shepherd_utils/index.html">MolecularDiffusion.utils.geometry.shepherd_utils</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../../utils/geometry/substituent_builder/index.html">MolecularDiffusion.utils.geometry.substituent_builder</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../../utils/geometry/substituent_geometries/index.html">MolecularDiffusion.utils.geometry.substituent_geometries</a></li>
-</ul>
-</li>
 <li class="toctree-l4"><a class="reference internal" href="../../../utils/io/index.html">MolecularDiffusion.utils.io</a></li>
-<li class="toctree-l4 has-children"><a class="reference internal" href="../../../utils/metrics/index.html">MolecularDiffusion.utils.metrics</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.metrics" class="toctree-checkbox" id="toctree-checkbox-23" name="toctree-checkbox-23" role="switch" type="checkbox"/><label for="toctree-checkbox-23"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l5"><a class="reference internal" href="../../../utils/metrics/geom_metrics/index.html">MolecularDiffusion.utils.metrics.geom_metrics</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../../utils/metrics/geom_stability/index.html">MolecularDiffusion.utils.metrics.geom_stability</a></li>
-</ul>
-</li>
 <li class="toctree-l4"><a class="reference internal" href="../../../utils/molgraph_utils/index.html">MolecularDiffusion.utils.molgraph_utils</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../../utils/plot_function/index.html">MolecularDiffusion.utils.plot_function</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../../utils/pretty/index.html">MolecularDiffusion.utils.pretty</a></li>
-<li class="toctree-l4 has-children"><a class="reference internal" href="../../../utils/runtime/index.html">MolecularDiffusion.utils.runtime</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.runtime" class="toctree-checkbox" id="toctree-checkbox-24" name="toctree-checkbox-24" role="switch" type="checkbox"/><label for="toctree-checkbox-24"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l5"><a class="reference internal" href="../../../utils/runtime/comm/index.html">MolecularDiffusion.utils.runtime.comm</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../../utils/runtime/torch/index.html">MolecularDiffusion.utils.runtime.torch</a></li>
-</ul>
-</li>
 <li class="toctree-l4"><a class="reference internal" href="../../../utils/sascore/index.html">MolecularDiffusion.utils.sascore</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../../utils/shape_measure/index.html">MolecularDiffusion.utils.shape_measure</a></li>
-<li class="toctree-l4 has-children"><a class="reference internal" href="../../../utils/shepherd_score/index.html">MolecularDiffusion.utils.shepherd_score</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.shepherd_score" class="toctree-checkbox" id="toctree-checkbox-25" name="toctree-checkbox-25" role="switch" type="checkbox"/><label for="toctree-checkbox-25"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l5 has-children"><a class="reference internal" href="../../../utils/shepherd_score/alignment/index.html">MolecularDiffusion.utils.shepherd_score.alignment</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.shepherd_score.alignment" class="toctree-checkbox" id="toctree-checkbox-26" name="toctree-checkbox-26" role="switch" type="checkbox"/><label for="toctree-checkbox-26"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l6 has-children"><a class="reference internal" href="../../../utils/shepherd_score/alignment/utils/index.html">MolecularDiffusion.utils.shepherd_score.alignment.utils</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.shepherd_score.alignment.utils" class="toctree-checkbox" id="toctree-checkbox-27" name="toctree-checkbox-27" role="switch" type="checkbox"/><label for="toctree-checkbox-27"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l4 has-children"><a class="reference internal" href="../../../utils/shepherd_score/index.html">MolecularDiffusion.utils.shepherd_score</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.shepherd_score" class="toctree-checkbox" id="toctree-checkbox-18" name="toctree-checkbox-18" role="switch" type="checkbox"/><label for="toctree-checkbox-18"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l5 has-children"><a class="reference internal" href="../../../utils/shepherd_score/alignment/index.html">MolecularDiffusion.utils.shepherd_score.alignment</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.shepherd_score.alignment" class="toctree-checkbox" id="toctree-checkbox-19" name="toctree-checkbox-19" role="switch" type="checkbox"/><label for="toctree-checkbox-19"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l6 has-children"><a class="reference internal" href="../../../utils/shepherd_score/alignment/utils/index.html">MolecularDiffusion.utils.shepherd_score.alignment.utils</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.shepherd_score.alignment.utils" class="toctree-checkbox" id="toctree-checkbox-20" name="toctree-checkbox-20" role="switch" type="checkbox"/><label for="toctree-checkbox-20"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l7"><a class="reference internal" href="../../../utils/shepherd_score/alignment/utils/pca/index.html">MolecularDiffusion.utils.shepherd_score.alignment.utils.pca</a></li>
 <li class="toctree-l7"><a class="reference internal" href="../../../utils/shepherd_score/alignment/utils/pca_np/index.html">MolecularDiffusion.utils.shepherd_score.alignment.utils.pca_np</a></li>
 <li class="toctree-l7"><a class="reference internal" href="../../../utils/shepherd_score/alignment/utils/se3/index.html">MolecularDiffusion.utils.shepherd_score.alignment.utils.se3</a></li>
@@ -478,12 +397,12 @@
 </li>
 <li class="toctree-l5"><a class="reference internal" href="../../../utils/shepherd_score/extract_profiles/index.html">MolecularDiffusion.utils.shepherd_score.extract_profiles</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../../../utils/shepherd_score/generate_point_cloud/index.html">MolecularDiffusion.utils.shepherd_score.generate_point_cloud</a></li>
-<li class="toctree-l5 has-children"><a class="reference internal" href="../../../utils/shepherd_score/pharm_utils/index.html">MolecularDiffusion.utils.shepherd_score.pharm_utils</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.shepherd_score.pharm_utils" class="toctree-checkbox" id="toctree-checkbox-28" name="toctree-checkbox-28" role="switch" type="checkbox"/><label for="toctree-checkbox-28"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l5 has-children"><a class="reference internal" href="../../../utils/shepherd_score/pharm_utils/index.html">MolecularDiffusion.utils.shepherd_score.pharm_utils</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.shepherd_score.pharm_utils" class="toctree-checkbox" id="toctree-checkbox-21" name="toctree-checkbox-21" role="switch" type="checkbox"/><label for="toctree-checkbox-21"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l6"><a class="reference internal" href="../../../utils/shepherd_score/pharm_utils/pharmacophore/index.html">MolecularDiffusion.utils.shepherd_score.pharm_utils.pharmacophore</a></li>
 <li class="toctree-l6"><a class="reference internal" href="../../../utils/shepherd_score/pharm_utils/pharmvec/index.html">MolecularDiffusion.utils.shepherd_score.pharm_utils.pharmvec</a></li>
 </ul>
 </li>
-<li class="toctree-l5 has-children"><a class="reference internal" href="../../../utils/shepherd_score/score/index.html">MolecularDiffusion.utils.shepherd_score.score</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.shepherd_score.score" class="toctree-checkbox" id="toctree-checkbox-29" name="toctree-checkbox-29" role="switch" type="checkbox"/><label for="toctree-checkbox-29"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l5 has-children"><a class="reference internal" href="../../../utils/shepherd_score/score/index.html">MolecularDiffusion.utils.shepherd_score.score</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.shepherd_score.score" class="toctree-checkbox" id="toctree-checkbox-22" name="toctree-checkbox-22" role="switch" type="checkbox"/><label for="toctree-checkbox-22"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l6"><a class="reference internal" href="../../../utils/shepherd_score/score/analytical_gradients/index.html">MolecularDiffusion.utils.shepherd_score.score.analytical_gradients</a></li>
 <li class="toctree-l6"><a class="reference internal" href="../../../utils/shepherd_score/score/constants/index.html">MolecularDiffusion.utils.shepherd_score.score.constants</a></li>
 <li class="toctree-l6"><a class="reference internal" href="../../../utils/shepherd_score/score/electrostatic_scoring/index.html">MolecularDiffusion.utils.shepherd_score.score.electrostatic_scoring</a></li>
@@ -501,7 +420,7 @@
 <li class="toctree-l4"><a class="reference internal" href="../../../utils/substituent_builder/index.html">MolecularDiffusion.utils.substituent_builder</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../../utils/substituent_geometries/index.html">MolecularDiffusion.utils.substituent_geometries</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../../utils/torch/index.html">MolecularDiffusion.utils.torch</a></li>
-<li class="toctree-l4 has-children"><a class="reference internal" href="../../../utils/xyz2mol/index.html">MolecularDiffusion.utils.xyz2mol</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.xyz2mol" class="toctree-checkbox" id="toctree-checkbox-30" name="toctree-checkbox-30" role="switch" type="checkbox"/><label for="toctree-checkbox-30"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l4 has-children"><a class="reference internal" href="../../../utils/xyz2mol/index.html">MolecularDiffusion.utils.xyz2mol</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.xyz2mol" class="toctree-checkbox" id="toctree-checkbox-23" name="toctree-checkbox-23" role="switch" type="checkbox"/><label for="toctree-checkbox-23"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l5"><a class="reference internal" href="../../../utils/xyz2mol/converter/index.html">MolecularDiffusion.utils.xyz2mol.converter</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../../../utils/xyz2mol/elements/index.html">MolecularDiffusion.utils.xyz2mol.elements</a></li>
 </ul>
@@ -549,17 +468,212 @@
               <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
             </button>
           </div>
-          <label class="toc-overlay-icon toc-content-icon no-toc" for="__toc">
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
             <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
           </label>
         </div>
         <article role="main" id="furo-main-content">
           <section id="module-MolecularDiffusion.data.component.diffpharma_data">
 <span id="moleculardiffusion-data-component-diffpharma-data"></span><h1>MolecularDiffusion.data.component.diffpharma_data<a class="headerlink" href="#module-MolecularDiffusion.data.component.diffpharma_data" title="Link to this heading">¶</a></h1>
-<p>Alias of <code class="docutils literal notranslate"><span class="pre">MolecularDiffusion.data.integrations.diffpharma_data</span></code>.</p>
-<p>The module moved into <code class="docutils literal notranslate"><span class="pre">data/integrations/</span></code>. This path keeps working: it is the same
-module object, so imports and <code class="docutils literal notranslate"><span class="pre">_target_</span></code> strings written against the old path
-still resolve.</p>
+<p>Dataset / collate / DataModule for DiffPharma complexes.</p>
+<p>DiffPharma needs four node sets per complex – ligand, protein pocket,
+H-bond pseudo-particles, hydrophobic pseudo-particles – flat-concatenated
+with <code class="docutils literal notranslate"><span class="pre">torch_scatter</span></code>-style masks. That is not expressible as the platform’s
+padded single-node-set PointCloud batch, so this module brings its own
+Dataset + <code class="docutils literal notranslate"><span class="pre">collate_fn</span></code> and is selected via <code class="docutils literal notranslate"><span class="pre">_target_</span></code> from
+<code class="docutils literal notranslate"><span class="pre">configs/data/diffpharma_dataset.yaml</span></code>. Precedent:
+<code class="docutils literal notranslate"><span class="pre">data/component/pharmacophore.py::PharmacophoreDataModule</span></code>, which likewise
+ships a non-PointCloud container through the same DataModule seam
+(<code class="docutils literal notranslate"><span class="pre">cli/train.py</span></code> -&gt; <code class="docutils literal notranslate"><span class="pre">.load()</span></code> / <code class="docutils literal notranslate"><span class="pre">.train_set</span></code> / <code class="docutils literal notranslate"><span class="pre">.collate_fn</span></code>, and
+<code class="docutils literal notranslate"><span class="pre">data/lightning_data_module.py</span></code>’s <code class="docutils literal notranslate"><span class="pre">collate_fn</span> <span class="pre">or</span> <span class="pre">graph_collate</span></code>).</p>
+<p>Storage is one ASE db row per complex, written by
+<code class="docutils literal notranslate"><span class="pre">docs/model_integrations/diffpharma/scripts/convert_dataset.py</span></code>:</p>
+<blockquote>
+<div><p>Atoms            -&gt; ligand only (positions + Z; Z=0 for ‘others’)
+key_value_pairs  -&gt; name, n_lig, n_pocket, n_interh, n_interhp
+data             -&gt; lig_one_hot + every other node set’s coords/one_hot,</p>
+<blockquote>
+<div><p>plus the (unused by the model) interaction ids</p>
+</div></blockquote>
+</div></blockquote>
+<p><code class="docutils literal notranslate"><span class="pre">data['lig_one_hot']</span></code> – not <code class="docutils literal notranslate"><span class="pre">numbers</span></code> – is the authoritative ligand
+atom type; Z=0 is not invertible back to ‘others’.</p>
+<section id="attributes">
+<h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">¶</a></h2>
+<div class="table-wrapper autosummary longtable docutils container">
+<table class="autosummary longtable docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.GROUPS" title="MolecularDiffusion.data.component.diffpharma_data.GROUPS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">GROUPS</span></code></a></p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.logger" title="MolecularDiffusion.data.component.diffpharma_data.logger"><code class="xref py py-obj docutils literal notranslate"><span class="pre">logger</span></code></a></p></td>
+<td><p></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="classes">
+<h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">¶</a></h2>
+<div class="table-wrapper autosummary longtable docutils container">
+<table class="autosummary longtable docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule" title="MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule"><code class="xref py py-obj docutils literal notranslate"><span class="pre">DiffPharmaDataModule</span></code></a></p></td>
+<td><p>DataModule contract: <code class="docutils literal notranslate"><span class="pre">load()</span></code> + <code class="docutils literal notranslate"><span class="pre">train_set</span></code>/<code class="docutils literal notranslate"><span class="pre">valid_set</span></code>/<code class="docutils literal notranslate"><span class="pre">test_set</span></code>.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataset" title="MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataset"><code class="xref py py-obj docutils literal notranslate"><span class="pre">DiffPharmaDataset</span></code></a></p></td>
+<td><p>One converted ASE db -&gt; one complex per index.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="functions">
+<h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">¶</a></h2>
+<div class="table-wrapper autosummary longtable docutils container">
+<table class="autosummary longtable docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.diffpharma_collate" title="MolecularDiffusion.data.component.diffpharma_data.diffpharma_collate"><code class="xref py py-obj docutils literal notranslate"><span class="pre">diffpharma_collate</span></code></a>(batch) → Dict[str, Any]</p></td>
+<td><p>Concatenate complexes; scatter masks are renumbered 0..B-1.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="module-contents">
+<h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">¶</a></h2>
+<dl class="py class">
+<dt class="sig sig-object py" id="MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">MolecularDiffusion.data.component.diffpharma_data.</span></span><span class="sig-name descname"><span class="pre">DiffPharmaDataModule</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">train_file</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'train.db'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">val_file</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'val.db'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">test_file</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'test.db'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">batch_size</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><span class="pre">int</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">8</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">num_workers</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><span class="pre">int</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">center</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="(in Python v3.15)"><span class="pre">bool</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">limit</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><span class="pre">int</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">atom_vocab</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">List</span><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">task_type</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'diffusion_diffpharma'</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Any</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule" title="Link to this definition">¶</a></dt>
+<dd><p>DataModule contract: <code class="docutils literal notranslate"><span class="pre">load()</span></code> + <code class="docutils literal notranslate"><span class="pre">train_set</span></code>/<code class="docutils literal notranslate"><span class="pre">valid_set</span></code>/<code class="docutils literal notranslate"><span class="pre">test_set</span></code>.</p>
+<dl class="py method">
+<dt class="sig sig-object py" id="MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.load">
+<span class="sig-name descname"><span class="pre">load</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span></span><a class="headerlink" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.load" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.atom_vocab">
+<span class="sig-name descname"><span class="pre">atom_vocab</span></span><a class="headerlink" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.atom_vocab" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.batch_size">
+<span class="sig-name descname"><span class="pre">batch_size</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">8</span></span><a class="headerlink" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.batch_size" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.center">
+<span class="sig-name descname"><span class="pre">center</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">True</span></span><a class="headerlink" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.center" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.collate_fn">
+<span class="sig-name descname"><span class="pre">collate_fn</span></span><a class="headerlink" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.collate_fn" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.kwargs">
+<span class="sig-name descname"><span class="pre">kwargs</span></span><a class="headerlink" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.kwargs" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.limit">
+<span class="sig-name descname"><span class="pre">limit</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">None</span></span><a class="headerlink" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.limit" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.num_workers">
+<span class="sig-name descname"><span class="pre">num_workers</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0</span></span><a class="headerlink" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.num_workers" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.root">
+<span class="sig-name descname"><span class="pre">root</span></span><a class="headerlink" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.root" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.task_type">
+<span class="sig-name descname"><span class="pre">task_type</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'diffusion_diffpharma'</span></span><a class="headerlink" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.task_type" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.test_file">
+<span class="sig-name descname"><span class="pre">test_file</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'test.db'</span></span><a class="headerlink" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.test_file" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.test_set">
+<span class="sig-name descname"><span class="pre">test_set</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">None</span></span><a class="headerlink" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.test_set" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.train_file">
+<span class="sig-name descname"><span class="pre">train_file</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'train.db'</span></span><a class="headerlink" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.train_file" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.train_set">
+<span class="sig-name descname"><span class="pre">train_set</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">None</span></span><a class="headerlink" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.train_set" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.val_file">
+<span class="sig-name descname"><span class="pre">val_file</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'val.db'</span></span><a class="headerlink" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.val_file" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.valid_set">
+<span class="sig-name descname"><span class="pre">valid_set</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">None</span></span><a class="headerlink" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.valid_set" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataset">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">MolecularDiffusion.data.component.diffpharma_data.</span></span><span class="sig-name descname"><span class="pre">DiffPharmaDataset</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">db_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">center</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="(in Python v3.15)"><span class="pre">bool</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">limit</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><span class="pre">int</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataset" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.pytorch.org/docs/stable/data.html#torch.utils.data.Dataset" title="(in PyTorch v2.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">torch.utils.data.Dataset</span></code></a></p>
+<p>One converted ASE db -&gt; one complex per index.</p>
+<p><code class="docutils literal notranslate"><span class="pre">center=True</span></code> subtracts the joint ligand+pocket centroid from all four
+node sets (upstream <code class="docutils literal notranslate"><span class="pre">dataset.py:68-78</span></code>); generation needs
+<code class="docutils literal notranslate"><span class="pre">center=False</span></code> so the output is in the input pocket’s frame.</p>
+<p># ponytail: rows are read eagerly into RAM at construction, like
+# upstream’s whole-npz load. Fine to ~100k complexes; if the full
+# CrossDocked train split ever needs to stream, make __getitem__ read the
+# row by id instead.</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataset.center">
+<span class="sig-name descname"><span class="pre">center</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">True</span></span><a class="headerlink" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataset.center" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataset.db_path">
+<span class="sig-name descname"><span class="pre">db_path</span></span><a class="headerlink" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataset.db_path" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataset.entries">
+<span class="sig-name descname"><span class="pre">entries</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">List</span><span class="p"><span class="pre">[</span></span><span class="pre">Dict</span><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">[]</span></span><a class="headerlink" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataset.entries" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="MolecularDiffusion.data.component.diffpharma_data.diffpharma_collate">
+<span class="sig-prename descclassname"><span class="pre">MolecularDiffusion.data.component.diffpharma_data.</span></span><span class="sig-name descname"><span class="pre">diffpharma_collate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">batch</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">List</span><span class="p"><span class="pre">[</span></span><span class="pre">Dict</span><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">Dict</span><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#MolecularDiffusion.data.component.diffpharma_data.diffpharma_collate" title="Link to this definition">¶</a></dt>
+<dd><p>Concatenate complexes; scatter masks are renumbered 0..B-1.</p>
+</dd></dl>
+
+<dl class="py data">
+<dt class="sig sig-object py" id="MolecularDiffusion.data.component.diffpharma_data.GROUPS">
+<span class="sig-prename descclassname"><span class="pre">MolecularDiffusion.data.component.diffpharma_data.</span></span><span class="sig-name descname"><span class="pre">GROUPS</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">('lig',</span> <span class="pre">'pocket',</span> <span class="pre">'interh',</span> <span class="pre">'interhp')</span></span><a class="headerlink" href="#MolecularDiffusion.data.component.diffpharma_data.GROUPS" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py data">
+<dt class="sig sig-object py" id="MolecularDiffusion.data.component.diffpharma_data.logger">
+<span class="sig-prename descclassname"><span class="pre">MolecularDiffusion.data.component.diffpharma_data.</span></span><span class="sig-name descname"><span class="pre">logger</span></span><a class="headerlink" href="#MolecularDiffusion.data.component.diffpharma_data.logger" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</section>
 </section>
 
         </article>
@@ -591,7 +705,7 @@ still resolve.</p>
         <div class="bottom-of-page">
           <div class="left-details">
             <div class="copyright">
-                Copyright &#169; 2025-2026, pregHosh
+                Copyright &#169; 2025, pregHosh
             </div>
             Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
             
@@ -622,8 +736,60 @@ still resolve.</p>
         
       </footer>
     </div>
-    <aside class="toc-drawer no-toc">
+    <aside class="toc-drawer">
       
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            On this page
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#">MolecularDiffusion.data.component.diffpharma_data</a><ul>
+<li><a class="reference internal" href="#attributes">Attributes</a></li>
+<li><a class="reference internal" href="#classes">Classes</a></li>
+<li><a class="reference internal" href="#functions">Functions</a></li>
+<li><a class="reference internal" href="#module-contents">Module Contents</a><ul>
+<li><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule"><code class="docutils literal notranslate"><span class="pre">DiffPharmaDataModule</span></code></a><ul>
+<li><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.load"><code class="docutils literal notranslate"><span class="pre">DiffPharmaDataModule.load()</span></code></a></li>
+<li><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.atom_vocab"><code class="docutils literal notranslate"><span class="pre">DiffPharmaDataModule.atom_vocab</span></code></a></li>
+<li><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.batch_size"><code class="docutils literal notranslate"><span class="pre">DiffPharmaDataModule.batch_size</span></code></a></li>
+<li><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.center"><code class="docutils literal notranslate"><span class="pre">DiffPharmaDataModule.center</span></code></a></li>
+<li><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.collate_fn"><code class="docutils literal notranslate"><span class="pre">DiffPharmaDataModule.collate_fn</span></code></a></li>
+<li><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.kwargs"><code class="docutils literal notranslate"><span class="pre">DiffPharmaDataModule.kwargs</span></code></a></li>
+<li><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.limit"><code class="docutils literal notranslate"><span class="pre">DiffPharmaDataModule.limit</span></code></a></li>
+<li><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.num_workers"><code class="docutils literal notranslate"><span class="pre">DiffPharmaDataModule.num_workers</span></code></a></li>
+<li><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.root"><code class="docutils literal notranslate"><span class="pre">DiffPharmaDataModule.root</span></code></a></li>
+<li><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.task_type"><code class="docutils literal notranslate"><span class="pre">DiffPharmaDataModule.task_type</span></code></a></li>
+<li><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.test_file"><code class="docutils literal notranslate"><span class="pre">DiffPharmaDataModule.test_file</span></code></a></li>
+<li><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.test_set"><code class="docutils literal notranslate"><span class="pre">DiffPharmaDataModule.test_set</span></code></a></li>
+<li><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.train_file"><code class="docutils literal notranslate"><span class="pre">DiffPharmaDataModule.train_file</span></code></a></li>
+<li><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.train_set"><code class="docutils literal notranslate"><span class="pre">DiffPharmaDataModule.train_set</span></code></a></li>
+<li><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.val_file"><code class="docutils literal notranslate"><span class="pre">DiffPharmaDataModule.val_file</span></code></a></li>
+<li><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataModule.valid_set"><code class="docutils literal notranslate"><span class="pre">DiffPharmaDataModule.valid_set</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataset"><code class="docutils literal notranslate"><span class="pre">DiffPharmaDataset</span></code></a><ul>
+<li><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataset.center"><code class="docutils literal notranslate"><span class="pre">DiffPharmaDataset.center</span></code></a></li>
+<li><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataset.db_path"><code class="docutils literal notranslate"><span class="pre">DiffPharmaDataset.db_path</span></code></a></li>
+<li><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.DiffPharmaDataset.entries"><code class="docutils literal notranslate"><span class="pre">DiffPharmaDataset.entries</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.diffpharma_collate"><code class="docutils literal notranslate"><span class="pre">diffpharma_collate()</span></code></a></li>
+<li><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.GROUPS"><code class="docutils literal notranslate"><span class="pre">GROUPS</span></code></a></li>
+<li><a class="reference internal" href="#MolecularDiffusion.data.component.diffpharma_data.logger"><code class="docutils literal notranslate"><span class="pre">logger</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+      </div>
       
       
     </aside>

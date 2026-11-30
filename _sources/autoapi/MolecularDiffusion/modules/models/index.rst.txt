@@ -3,22 +3,6 @@ MolecularDiffusion.modules.models
 
 .. py:module:: MolecularDiffusion.modules.models
 
-.. autoapi-nested-parse::
-
-   Model classes, imported on first use (PEP 562).
-
-   Layout: ``edm/`` holds the diffusion / flow-matching wrappers, ``dynamics/`` the
-   denoising networks they call, and every other sub-package is one architecture.
-   The old flat paths (``models.egcl``, ``models.en_diffusion``, ...) are aliases
-   of the moved modules, so existing imports, ``_target_`` strings and pickled
-   checkpoints keep working.
-
-   ``import MolecularDiffusion.modules.models.<anything>`` runs this file, and
-   loading every EDM variant eagerly cost ~6 s and ~900 MB. The public names and
-   ``from MolecularDiffusion.modules.models import EGNN`` keep working; the
-   submodule behind a name is imported when the name is first read.
-
-
 
 Submodules
 ----------
@@ -34,12 +18,9 @@ Submodules
    /autoapi/MolecularDiffusion/modules/models/diffsmol/index
    /autoapi/MolecularDiffusion/modules/models/diffspectra/index
    /autoapi/MolecularDiffusion/modules/models/ditmc/index
-   /autoapi/MolecularDiffusion/modules/models/dynamics/index
-   /autoapi/MolecularDiffusion/modules/models/edm/index
    /autoapi/MolecularDiffusion/modules/models/egcl/index
    /autoapi/MolecularDiffusion/modules/models/egt/index
    /autoapi/MolecularDiffusion/modules/models/en_diffusion/index
-   /autoapi/MolecularDiffusion/modules/models/enscond/index
    /autoapi/MolecularDiffusion/modules/models/equifm/index
    /autoapi/MolecularDiffusion/modules/models/equiformer_v2_backbone/index
    /autoapi/MolecularDiffusion/modules/models/equiformer_v2_dynamics/index
@@ -59,8 +40,6 @@ Submodules
    /autoapi/MolecularDiffusion/modules/models/ligandiff_multi/index
    /autoapi/MolecularDiffusion/modules/models/loqi/index
    /autoapi/MolecularDiffusion/modules/models/midi/index
-   /autoapi/MolecularDiffusion/modules/models/mol3d/index
-   /autoapi/MolecularDiffusion/modules/models/morph/index
    /autoapi/MolecularDiffusion/modules/models/nextmol/index
    /autoapi/MolecularDiffusion/modules/models/noisemodel/index
    /autoapi/MolecularDiffusion/modules/models/oareactdiff/index
@@ -69,7 +48,6 @@ Submodules
    /autoapi/MolecularDiffusion/modules/models/pharmacophore_dynamics/index
    /autoapi/MolecularDiffusion/modules/models/pmdm/index
    /autoapi/MolecularDiffusion/modules/models/reactot/index
-   /autoapi/MolecularDiffusion/modules/models/shepherd2/index
    /autoapi/MolecularDiffusion/modules/models/shepherd_arch/index
    /autoapi/MolecularDiffusion/modules/models/syncogen/index
    /autoapi/MolecularDiffusion/modules/models/tabasco/index

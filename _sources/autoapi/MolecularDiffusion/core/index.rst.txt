@@ -10,7 +10,6 @@ Submodules
 .. toctree::
    :maxdepth: 1
 
-   /autoapi/MolecularDiffusion/core/checkpoint/index
    /autoapi/MolecularDiffusion/core/core/index
    /autoapi/MolecularDiffusion/core/engine/index
    /autoapi/MolecularDiffusion/core/engine_lightning/index

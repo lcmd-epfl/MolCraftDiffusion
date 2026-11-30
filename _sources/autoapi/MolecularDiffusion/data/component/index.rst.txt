@@ -27,6 +27,5 @@ Submodules
    /autoapi/MolecularDiffusion/data/component/pmdm_data/index
    /autoapi/MolecularDiffusion/data/component/pointcloud/index
    /autoapi/MolecularDiffusion/data/component/reaction_data/index
-   /autoapi/MolecularDiffusion/data/component/shepherd2/index
 
 

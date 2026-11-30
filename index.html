@@ -15,7 +15,7 @@
     <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=4ae1632d" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="_static/styles/furo-extensions.css?v=8dab3a3b" />
-    <link rel="stylesheet" type="text/css" href="_static/custom.css?v=e473de32" />
+    <link rel="stylesheet" type="text/css" href="_static/custom.css?v=e7d56144" />
     
     
 
@@ -24,62 +24,31 @@
   body {
     --color-code-background: #f2f2f2;
   --color-code-foreground: #1e1e1e;
-  --color-brand-primary: #3A94D8;
-  --color-brand-content: #2E7DB8;
-  --color-admonition-title--note: #3A94D8;
-  --color-admonition-title-background--note: rgba(58, 148, 216, 0.12);
-  --color-admonition-title--tip: #1F9D7A;
-  --color-admonition-title-background--tip: rgba(31, 157, 122, 0.12);
-  --font-stack: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-stack--monospace: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace;
+  --color-brand-primary: #4A90D9;
+  --color-brand-content: #4A90D9;
+  --font-stack: Inter, sans-serif;
+  --font-stack--monospace: JetBrains Mono, monospace;
   
   }
   @media not print {
     body[data-theme="dark"] {
       --color-code-background: #202020;
   --color-code-foreground: #d0d0d0;
-  --color-brand-primary: #6BB6EB;
-  --color-brand-content: #7CC0EE;
-  --color-admonition-title--note: #6BB6EB;
-  --color-admonition-title-background--note: rgba(107, 182, 235, 0.14);
-  --color-admonition-title--tip: #4AC4A0;
-  --color-admonition-title-background--tip: rgba(74, 196, 160, 0.14);
+  --color-brand-primary: #6BAAD9;
+  --color-brand-content: #6BAAD9;
   
     }
     @media (prefers-color-scheme: dark) {
       body:not([data-theme="light"]) {
         --color-code-background: #202020;
   --color-code-foreground: #d0d0d0;
-  --color-brand-primary: #6BB6EB;
-  --color-brand-content: #7CC0EE;
-  --color-admonition-title--note: #6BB6EB;
-  --color-admonition-title-background--note: rgba(107, 182, 235, 0.14);
-  --color-admonition-title--tip: #4AC4A0;
-  --color-admonition-title-background--tip: rgba(74, 196, 160, 0.14);
+  --color-brand-primary: #6BAAD9;
+  --color-brand-content: #6BAAD9;
   
       }
     }
   }
-</style>
-
-
-
-
-
-
-<meta name="description" content="Modular open-source platform for 3D molecular generation (diffusion, flow matching, SBDD, conformers, transition states, spectra), property prediction, and automated evaluation across 35+ architectures." />
-<meta name="keywords" content="MolCraftDiffusion, 3D molecular generation, molecular design, diffusion models, flow matching, structure-based drug design, SBDD, conformer generation, transition state generation, equivariant neural networks, inverse design, computational chemistry, cheminformatics, drug discovery, PyTorch Geometric" />
-<meta property="og:site_name" content="MolCraftDiffusion" />
-<meta property="og:type" content="website" />
-<meta property="og:title" content="MolCraftDiffusion — Modular 3D Molecular Generation Platform" />
-<meta property="og:description" content="Modular open-source platform for 3D molecular generation (diffusion, flow matching, SBDD, conformers, transition states, spectra), property prediction, and automated evaluation across 35+ architectures." />
-<meta property="og:url" content="https://preghosh.github.io/MolCraftDiffusion/" />
-<meta property="og:image" content="https://raw.githubusercontent.com/pregHosh/MolCraftDiffusion/main/images/overview.png" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="MolCraftDiffusion — Modular 3D Molecular Generation Platform" />
-<meta name="twitter:description" content="Modular open-source platform for 3D molecular generation (diffusion, flow matching, SBDD, conformers, transition states, spectra), property prediction, and automated evaluation across 35+ architectures." />
-<meta name="twitter:image" content="https://raw.githubusercontent.com/pregHosh/MolCraftDiffusion/main/images/overview.png" />
-</head>
+</style></head>
   <body>
     
     <script>
@@ -241,7 +210,6 @@
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="installation.html">Installation</a></li>
 <li class="toctree-l1"><a class="reference internal" href="architectures.html">Model Architectures</a></li>
-<li class="toctree-l1"><a class="reference internal" href="config_templates.html">Configuration Templates</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Model Zoo</span></p>
 <ul>
@@ -255,24 +223,35 @@
 <li class="toctree-l1"><a class="reference internal" href="model_zoo/data.html">Using Zoo Datasets</a></li>
 <li class="toctree-l1"><a class="reference internal" href="model_zoo/registering.html">Registering Your Own Model</a></li>
 </ul>
-<p class="caption" role="heading"><span class="caption-text">Tutorials &amp; Guides</span></p>
+<p class="caption" role="heading"><span class="caption-text">Tutorials</span></p>
 <ul>
 <li class="toctree-l1 has-children"><a class="reference internal" href="tutorials/index.html">Tutorials</a><input aria-label="Toggle navigation of Tutorials" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="tutorials/00_data_preparation.html">Tutorial 0: Data Preparation &amp; Management</a></li>
-<li class="toctree-l2"><a class="reference internal" href="tutorials/01_training_diffusion.html">Tutorial 1: Training a Diffusion &amp; Generative Model</a></li>
-<li class="toctree-l2"><a class="reference internal" href="tutorials/02_training_regressor.html">Tutorial 2: Training a Property Predictor (Regressor / Classifier)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/01_training_diffusion.html">Tutorial 1: Training a Diffusion Model</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/02_training_regressor.html">Tutorial 2: Training a Regressor Model</a></li>
 <li class="toctree-l2"><a class="reference internal" href="tutorials/03_training_guidance.html">Tutorial 3: Training a Time-Aware Guidance Model</a></li>
-<li class="toctree-l2"><a class="reference internal" href="tutorials/04_finetuning.html">Tutorial 4: Fine-Tuning &amp; Adaptation</a></li>
-<li class="toctree-l2"><a class="reference internal" href="tutorials/05_generation_overview.html">Tutorial 5: Generation Overview</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/04_finetuning.html">Tutorial 4: Fine-Tuning a Diffusion Model</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/05_generation_overview.html">Tutorial 5: Molecule Generation Overview</a></li>
 <li class="toctree-l2"><a class="reference internal" href="tutorials/06_structure_guided.html">Tutorial 6: Structure-Guided Generation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="tutorials/07_property_directed.html">Tutorial 7: Property-Directed Generation</a></li>
-<li class="toctree-l2"><a class="reference internal" href="tutorials/08_eval_predict.html">Tutorial 8: Prediction &amp; Evaluation Modes</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/08_eval_predict.html">Tutorial 8: Prediction and Evaluation Modes</a></li>
 <li class="toctree-l2"><a class="reference internal" href="tutorials/09_analyze.html">Tutorial 9: Analyse Module - 3D Molecular Structure Analysis</a></li>
 <li class="toctree-l2"><a class="reference internal" href="tutorials/10_generation_sweeps.html">Tutorial 10: Generation Parameter Sweeps</a></li>
-<li class="toctree-l2"><a class="reference internal" href="tutorials/11_zoo_and_multi_arch.html">Tutorial 11: Model Zoo &amp; Multi-Architecture Workflows</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="workflows/index.html">Workflows</a><input aria-label="Toggle navigation of Workflows" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Applications</span></p>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="applications/index.html">Applications</a><input aria-label="Toggle navigation of Applications" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="applications/local_chemical_space.html">Application: Local Chemical Space Exploration</a></li>
+<li class="toctree-l2"><a class="reference internal" href="applications/library_design.html">Application: Library Design with Structure-Directed Generation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="applications/inverse_design.html">Application: Inverse Design</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Workflows</span></p>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="workflows/index.html">Workflows</a><input aria-label="Toggle navigation of Workflows" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="workflows/generate_and_filter.html">Workflow Example: Generate and Filter</a></li>
 <li class="toctree-l2"><a class="reference internal" href="workflows/transfer_learning.html">Workflow Example: Transfer Learning and Generate</a></li>
 <li class="toctree-l2"><a class="reference internal" href="workflows/conditioned_generation.html">Workflow Example: Conditioned Generation</a></li>
@@ -280,14 +259,12 @@
 <li class="toctree-l2"><a class="reference internal" href="workflows/visualization.html">Workflow: Visualise the Generated Chemical Space</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="applications/index.html">Applications</a><input aria-label="Toggle navigation of Applications" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l2"><a class="reference internal" href="applications/local_chemical_space.html">Application: Local Chemical Space Exploration</a></li>
-<li class="toctree-l2"><a class="reference internal" href="applications/library_design.html">Application: Library Design with Structure-Directed Generation</a></li>
-<li class="toctree-l2"><a class="reference internal" href="applications/inverse_design.html">Application: Inverse Design</a></li>
 </ul>
-</li>
+<p class="caption" role="heading"><span class="caption-text">Configuration Templates</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="config_templates.html">Configuration Templates</a></li>
 </ul>
-<p class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
 <ul>
 <li class="toctree-l1 has-children"><a class="reference internal" href="api.html">API Reference</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/index.html">MolecularDiffusion</a><input aria-label="Toggle navigation of MolecularDiffusion" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
@@ -308,11 +285,11 @@
 </ul>
 </li>
 <li class="toctree-l3 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/core/index.html">MolecularDiffusion.core</a><input aria-label="Toggle navigation of MolecularDiffusion.core" class="toctree-checkbox" id="toctree-checkbox-9" name="toctree-checkbox-9" role="switch" type="checkbox"/><label for="toctree-checkbox-9"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l4"><a class="reference internal" href="autoapi/MolecularDiffusion/core/checkpoint/index.html">MolecularDiffusion.core.checkpoint</a></li>
 <li class="toctree-l4"><a class="reference internal" href="autoapi/MolecularDiffusion/core/core/index.html">MolecularDiffusion.core.core</a></li>
 <li class="toctree-l4"><a class="reference internal" href="autoapi/MolecularDiffusion/core/engine/index.html">MolecularDiffusion.core.engine</a></li>
 <li class="toctree-l4"><a class="reference internal" href="autoapi/MolecularDiffusion/core/engine_lightning/index.html">MolecularDiffusion.core.engine_lightning</a></li>
 <li class="toctree-l4 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/core/lightning_callbacks/index.html">MolecularDiffusion.core.lightning_callbacks</a><input aria-label="Toggle navigation of MolecularDiffusion.core.lightning_callbacks" class="toctree-checkbox" id="toctree-checkbox-10" name="toctree-checkbox-10" role="switch" type="checkbox"/><label for="toctree-checkbox-10"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/core/lightning_callbacks/ema_callback/index.html">MolecularDiffusion.core.lightning_callbacks.ema_callback</a></li>
 <li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/core/lightning_callbacks/generative_eval_callback/index.html">MolecularDiffusion.core.lightning_callbacks.generative_eval_callback</a></li>
 </ul>
 </li>
@@ -339,39 +316,10 @@
 <li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/data/component/pmdm_data/index.html">MolecularDiffusion.data.component.pmdm_data</a></li>
 <li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/data/component/pointcloud/index.html">MolecularDiffusion.data.component.pointcloud</a></li>
 <li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/data/component/reaction_data/index.html">MolecularDiffusion.data.component.reaction_data</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/data/component/shepherd2/index.html">MolecularDiffusion.data.component.shepherd2</a></li>
 </ul>
 </li>
 <li class="toctree-l4"><a class="reference internal" href="autoapi/MolecularDiffusion/data/dataloader/index.html">MolecularDiffusion.data.dataloader</a></li>
 <li class="toctree-l4"><a class="reference internal" href="autoapi/MolecularDiffusion/data/dataset/index.html">MolecularDiffusion.data.dataset</a></li>
-<li class="toctree-l4 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/data/datasets/index.html">MolecularDiffusion.data.datasets</a><input aria-label="Toggle navigation of MolecularDiffusion.data.datasets" class="toctree-checkbox" id="toctree-checkbox-13" name="toctree-checkbox-13" role="switch" type="checkbox"/><label for="toctree-checkbox-13"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/data/datasets/dataset/index.html">MolecularDiffusion.data.datasets.dataset</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/data/datasets/graph3d_dataset/index.html">MolecularDiffusion.data.datasets.graph3d_dataset</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/data/datasets/pointcloud/index.html">MolecularDiffusion.data.datasets.pointcloud</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/data/datasets/reaction_data/index.html">MolecularDiffusion.data.datasets.reaction_data</a></li>
-</ul>
-</li>
-<li class="toctree-l4 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/data/features/index.html">MolecularDiffusion.data.features</a><input aria-label="Toggle navigation of MolecularDiffusion.data.features" class="toctree-checkbox" id="toctree-checkbox-14" name="toctree-checkbox-14" role="switch" type="checkbox"/><label for="toctree-checkbox-14"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/data/features/feature/index.html">MolecularDiffusion.data.features.feature</a></li>
-</ul>
-</li>
-<li class="toctree-l4 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/data/integrations/index.html">MolecularDiffusion.data.integrations</a><input aria-label="Toggle navigation of MolecularDiffusion.data.integrations" class="toctree-checkbox" id="toctree-checkbox-15" name="toctree-checkbox-15" role="switch" type="checkbox"/><label for="toctree-checkbox-15"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/data/integrations/apo2mol_data/index.html">MolecularDiffusion.data.integrations.apo2mol_data</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/data/integrations/diffdec_data/index.html">MolecularDiffusion.data.integrations.diffdec_data</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/data/integrations/diffint_data/index.html">MolecularDiffusion.data.integrations.diffint_data</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/data/integrations/diffint_prep/index.html">MolecularDiffusion.data.integrations.diffint_prep</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/data/integrations/diffpharma_data/index.html">MolecularDiffusion.data.integrations.diffpharma_data</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/data/integrations/diffpharma_prep/index.html">MolecularDiffusion.data.integrations.diffpharma_prep</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/data/integrations/diffsbdd_data/index.html">MolecularDiffusion.data.integrations.diffsbdd_data</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/data/integrations/enscond_data/index.html">MolecularDiffusion.data.integrations.enscond_data</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/data/integrations/goflow_data/index.html">MolecularDiffusion.data.integrations.goflow_data</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/data/integrations/kgdiff_data/index.html">MolecularDiffusion.data.integrations.kgdiff_data</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/data/integrations/oareactdiff_data/index.html">MolecularDiffusion.data.integrations.oareactdiff_data</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/data/integrations/pharmacophore/index.html">MolecularDiffusion.data.integrations.pharmacophore</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/data/integrations/pmdm_data/index.html">MolecularDiffusion.data.integrations.pmdm_data</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/data/integrations/shepherd2/index.html">MolecularDiffusion.data.integrations.shepherd2</a></li>
-</ul>
-</li>
 <li class="toctree-l4"><a class="reference internal" href="autoapi/MolecularDiffusion/data/lightning_data_module/index.html">MolecularDiffusion.data.lightning_data_module</a></li>
 <li class="toctree-l4"><a class="reference internal" href="autoapi/MolecularDiffusion/data/valency_tables/index.html">MolecularDiffusion.data.valency_tables</a></li>
 </ul>
@@ -379,16 +327,14 @@
 <li class="toctree-l3"><a class="reference internal" href="autoapi/MolecularDiffusion/device/index.html">MolecularDiffusion.device</a></li>
 <li class="toctree-l3"><a class="reference internal" href="autoapi/MolecularDiffusion/molcraftdiff/index.html">MolecularDiffusion.molcraftdiff</a></li>
 <li class="toctree-l3"><a class="reference internal" href="autoapi/MolecularDiffusion/optional/index.html">MolecularDiffusion.optional</a></li>
-<li class="toctree-l3 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/index.html">MolecularDiffusion.runmodes</a><input aria-label="Toggle navigation of MolecularDiffusion.runmodes" class="toctree-checkbox" id="toctree-checkbox-16" name="toctree-checkbox-16" role="switch" type="checkbox"/><label for="toctree-checkbox-16"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l4 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/analyze/index.html">MolecularDiffusion.runmodes.analyze</a><input aria-label="Toggle navigation of MolecularDiffusion.runmodes.analyze" class="toctree-checkbox" id="toctree-checkbox-17" name="toctree-checkbox-17" role="switch" type="checkbox"/><label for="toctree-checkbox-17"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/index.html">MolecularDiffusion.runmodes</a><input aria-label="Toggle navigation of MolecularDiffusion.runmodes" class="toctree-checkbox" id="toctree-checkbox-13" name="toctree-checkbox-13" role="switch" type="checkbox"/><label for="toctree-checkbox-13"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l4 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/analyze/index.html">MolecularDiffusion.runmodes.analyze</a><input aria-label="Toggle navigation of MolecularDiffusion.runmodes.analyze" class="toctree-checkbox" id="toctree-checkbox-14" name="toctree-checkbox-14" role="switch" type="checkbox"/><label for="toctree-checkbox-14"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/analyze/compare_to_optimized/index.html">MolecularDiffusion.runmodes.analyze.compare_to_optimized</a></li>
 <li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/analyze/compute_metrics/index.html">MolecularDiffusion.runmodes.analyze.compute_metrics</a></li>
 <li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/analyze/conformer_metrics/index.html">MolecularDiffusion.runmodes.analyze.conformer_metrics</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/analyze/dock_library/index.html">MolecularDiffusion.runmodes.analyze.dock_library</a></li>
 <li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/analyze/docking/index.html">MolecularDiffusion.runmodes.analyze.docking</a></li>
 <li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/analyze/druglike/index.html">MolecularDiffusion.runmodes.analyze.druglike</a></li>
 <li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/analyze/featurize/index.html">MolecularDiffusion.runmodes.analyze.featurize</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/analyze/property_bias/index.html">MolecularDiffusion.runmodes.analyze.property_bias</a></li>
 <li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/analyze/similarity3d/index.html">MolecularDiffusion.runmodes.analyze.similarity3d</a></li>
 <li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/analyze/ssl3d_embed/index.html">MolecularDiffusion.runmodes.analyze.ssl3d_embed</a></li>
 <li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/analyze/uma_embeddings/index.html">MolecularDiffusion.runmodes.analyze.uma_embeddings</a></li>
@@ -397,14 +343,14 @@
 <li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/analyze/xyz2mol/index.html">MolecularDiffusion.runmodes.analyze.xyz2mol</a></li>
 </ul>
 </li>
-<li class="toctree-l4 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/generate/index.html">MolecularDiffusion.runmodes.generate</a><input aria-label="Toggle navigation of MolecularDiffusion.runmodes.generate" class="toctree-checkbox" id="toctree-checkbox-18" name="toctree-checkbox-18" role="switch" type="checkbox"/><label for="toctree-checkbox-18"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l4 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/generate/index.html">MolecularDiffusion.runmodes.generate</a><input aria-label="Toggle navigation of MolecularDiffusion.runmodes.generate" class="toctree-checkbox" id="toctree-checkbox-15" name="toctree-checkbox-15" role="switch" type="checkbox"/><label for="toctree-checkbox-15"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/generate/sweep/index.html">MolecularDiffusion.runmodes.generate.sweep</a></li>
 <li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/generate/tasks_conformer/index.html">MolecularDiffusion.runmodes.generate.tasks_conformer</a></li>
 <li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/generate/tasks_gcdm_optimize/index.html">MolecularDiffusion.runmodes.generate.tasks_gcdm_optimize</a></li>
 <li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/generate/tasks_generate/index.html">MolecularDiffusion.runmodes.generate.tasks_generate</a></li>
 </ul>
 </li>
-<li class="toctree-l4 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/train/index.html">MolecularDiffusion.runmodes.train</a><input aria-label="Toggle navigation of MolecularDiffusion.runmodes.train" class="toctree-checkbox" id="toctree-checkbox-19" name="toctree-checkbox-19" role="switch" type="checkbox"/><label for="toctree-checkbox-19"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l4 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/train/index.html">MolecularDiffusion.runmodes.train</a><input aria-label="Toggle navigation of MolecularDiffusion.runmodes.train" class="toctree-checkbox" id="toctree-checkbox-16" name="toctree-checkbox-16" role="switch" type="checkbox"/><label for="toctree-checkbox-16"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/train/data/index.html">MolecularDiffusion.runmodes.train.data</a></li>
 <li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/train/eval/index.html">MolecularDiffusion.runmodes.train.eval</a></li>
 <li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/runmodes/train/logger/index.html">MolecularDiffusion.runmodes.train.logger</a></li>
@@ -421,15 +367,7 @@
 </li>
 </ul>
 </li>
-<li class="toctree-l3 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/index.html">MolecularDiffusion.utils</a><input aria-label="Toggle navigation of MolecularDiffusion.utils" class="toctree-checkbox" id="toctree-checkbox-20" name="toctree-checkbox-20" role="switch" type="checkbox"/><label for="toctree-checkbox-20"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l4 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/chem/index.html">MolecularDiffusion.utils.chem</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.chem" class="toctree-checkbox" id="toctree-checkbox-21" name="toctree-checkbox-21" role="switch" type="checkbox"/><label for="toctree-checkbox-21"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/chem/conformer_pool/index.html">MolecularDiffusion.utils.chem.conformer_pool</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/chem/geom_analyzer/index.html">MolecularDiffusion.utils.chem.geom_analyzer</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/chem/molgraph_utils/index.html">MolecularDiffusion.utils.chem.molgraph_utils</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/chem/sascore/index.html">MolecularDiffusion.utils.chem.sascore</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/chem/smilify/index.html">MolecularDiffusion.utils.chem.smilify</a></li>
-</ul>
-</li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/index.html">MolecularDiffusion.utils</a><input aria-label="Toggle navigation of MolecularDiffusion.utils" class="toctree-checkbox" id="toctree-checkbox-17" name="toctree-checkbox-17" role="switch" type="checkbox"/><label for="toctree-checkbox-17"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l4"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/comm/index.html">MolecularDiffusion.utils.comm</a></li>
 <li class="toctree-l4"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/conformer_pool/index.html">MolecularDiffusion.utils.conformer_pool</a></li>
 <li class="toctree-l4"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/diffusion_utils/index.html">MolecularDiffusion.utils.diffusion_utils</a></li>
@@ -440,34 +378,15 @@
 <li class="toctree-l4"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/geom_metrics/index.html">MolecularDiffusion.utils.geom_metrics</a></li>
 <li class="toctree-l4"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/geom_stability/index.html">MolecularDiffusion.utils.geom_stability</a></li>
 <li class="toctree-l4"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/geom_utils/index.html">MolecularDiffusion.utils.geom_utils</a></li>
-<li class="toctree-l4 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/geometry/index.html">MolecularDiffusion.utils.geometry</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.geometry" class="toctree-checkbox" id="toctree-checkbox-22" name="toctree-checkbox-22" role="switch" type="checkbox"/><label for="toctree-checkbox-22"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/geometry/geom_constant/index.html">MolecularDiffusion.utils.geometry.geom_constant</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/geometry/geom_utils/index.html">MolecularDiffusion.utils.geometry.geom_utils</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/geometry/shape_measure/index.html">MolecularDiffusion.utils.geometry.shape_measure</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/geometry/shepherd_utils/index.html">MolecularDiffusion.utils.geometry.shepherd_utils</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/geometry/substituent_builder/index.html">MolecularDiffusion.utils.geometry.substituent_builder</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/geometry/substituent_geometries/index.html">MolecularDiffusion.utils.geometry.substituent_geometries</a></li>
-</ul>
-</li>
 <li class="toctree-l4"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/io/index.html">MolecularDiffusion.utils.io</a></li>
-<li class="toctree-l4 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/metrics/index.html">MolecularDiffusion.utils.metrics</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.metrics" class="toctree-checkbox" id="toctree-checkbox-23" name="toctree-checkbox-23" role="switch" type="checkbox"/><label for="toctree-checkbox-23"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/metrics/geom_metrics/index.html">MolecularDiffusion.utils.metrics.geom_metrics</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/metrics/geom_stability/index.html">MolecularDiffusion.utils.metrics.geom_stability</a></li>
-</ul>
-</li>
 <li class="toctree-l4"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/molgraph_utils/index.html">MolecularDiffusion.utils.molgraph_utils</a></li>
 <li class="toctree-l4"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/plot_function/index.html">MolecularDiffusion.utils.plot_function</a></li>
 <li class="toctree-l4"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/pretty/index.html">MolecularDiffusion.utils.pretty</a></li>
-<li class="toctree-l4 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/runtime/index.html">MolecularDiffusion.utils.runtime</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.runtime" class="toctree-checkbox" id="toctree-checkbox-24" name="toctree-checkbox-24" role="switch" type="checkbox"/><label for="toctree-checkbox-24"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/runtime/comm/index.html">MolecularDiffusion.utils.runtime.comm</a></li>
-<li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/runtime/torch/index.html">MolecularDiffusion.utils.runtime.torch</a></li>
-</ul>
-</li>
 <li class="toctree-l4"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/sascore/index.html">MolecularDiffusion.utils.sascore</a></li>
 <li class="toctree-l4"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/shape_measure/index.html">MolecularDiffusion.utils.shape_measure</a></li>
-<li class="toctree-l4 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/shepherd_score/index.html">MolecularDiffusion.utils.shepherd_score</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.shepherd_score" class="toctree-checkbox" id="toctree-checkbox-25" name="toctree-checkbox-25" role="switch" type="checkbox"/><label for="toctree-checkbox-25"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l5 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/shepherd_score/alignment/index.html">MolecularDiffusion.utils.shepherd_score.alignment</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.shepherd_score.alignment" class="toctree-checkbox" id="toctree-checkbox-26" name="toctree-checkbox-26" role="switch" type="checkbox"/><label for="toctree-checkbox-26"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l6 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/shepherd_score/alignment/utils/index.html">MolecularDiffusion.utils.shepherd_score.alignment.utils</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.shepherd_score.alignment.utils" class="toctree-checkbox" id="toctree-checkbox-27" name="toctree-checkbox-27" role="switch" type="checkbox"/><label for="toctree-checkbox-27"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l4 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/shepherd_score/index.html">MolecularDiffusion.utils.shepherd_score</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.shepherd_score" class="toctree-checkbox" id="toctree-checkbox-18" name="toctree-checkbox-18" role="switch" type="checkbox"/><label for="toctree-checkbox-18"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l5 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/shepherd_score/alignment/index.html">MolecularDiffusion.utils.shepherd_score.alignment</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.shepherd_score.alignment" class="toctree-checkbox" id="toctree-checkbox-19" name="toctree-checkbox-19" role="switch" type="checkbox"/><label for="toctree-checkbox-19"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l6 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/shepherd_score/alignment/utils/index.html">MolecularDiffusion.utils.shepherd_score.alignment.utils</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.shepherd_score.alignment.utils" class="toctree-checkbox" id="toctree-checkbox-20" name="toctree-checkbox-20" role="switch" type="checkbox"/><label for="toctree-checkbox-20"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l7"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/shepherd_score/alignment/utils/pca/index.html">MolecularDiffusion.utils.shepherd_score.alignment.utils.pca</a></li>
 <li class="toctree-l7"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/shepherd_score/alignment/utils/pca_np/index.html">MolecularDiffusion.utils.shepherd_score.alignment.utils.pca_np</a></li>
 <li class="toctree-l7"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/shepherd_score/alignment/utils/se3/index.html">MolecularDiffusion.utils.shepherd_score.alignment.utils.se3</a></li>
@@ -478,12 +397,12 @@
 </li>
 <li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/shepherd_score/extract_profiles/index.html">MolecularDiffusion.utils.shepherd_score.extract_profiles</a></li>
 <li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/shepherd_score/generate_point_cloud/index.html">MolecularDiffusion.utils.shepherd_score.generate_point_cloud</a></li>
-<li class="toctree-l5 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/shepherd_score/pharm_utils/index.html">MolecularDiffusion.utils.shepherd_score.pharm_utils</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.shepherd_score.pharm_utils" class="toctree-checkbox" id="toctree-checkbox-28" name="toctree-checkbox-28" role="switch" type="checkbox"/><label for="toctree-checkbox-28"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l5 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/shepherd_score/pharm_utils/index.html">MolecularDiffusion.utils.shepherd_score.pharm_utils</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.shepherd_score.pharm_utils" class="toctree-checkbox" id="toctree-checkbox-21" name="toctree-checkbox-21" role="switch" type="checkbox"/><label for="toctree-checkbox-21"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l6"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/shepherd_score/pharm_utils/pharmacophore/index.html">MolecularDiffusion.utils.shepherd_score.pharm_utils.pharmacophore</a></li>
 <li class="toctree-l6"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/shepherd_score/pharm_utils/pharmvec/index.html">MolecularDiffusion.utils.shepherd_score.pharm_utils.pharmvec</a></li>
 </ul>
 </li>
-<li class="toctree-l5 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/shepherd_score/score/index.html">MolecularDiffusion.utils.shepherd_score.score</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.shepherd_score.score" class="toctree-checkbox" id="toctree-checkbox-29" name="toctree-checkbox-29" role="switch" type="checkbox"/><label for="toctree-checkbox-29"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l5 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/shepherd_score/score/index.html">MolecularDiffusion.utils.shepherd_score.score</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.shepherd_score.score" class="toctree-checkbox" id="toctree-checkbox-22" name="toctree-checkbox-22" role="switch" type="checkbox"/><label for="toctree-checkbox-22"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l6"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/shepherd_score/score/analytical_gradients/index.html">MolecularDiffusion.utils.shepherd_score.score.analytical_gradients</a></li>
 <li class="toctree-l6"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/shepherd_score/score/constants/index.html">MolecularDiffusion.utils.shepherd_score.score.constants</a></li>
 <li class="toctree-l6"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/shepherd_score/score/electrostatic_scoring/index.html">MolecularDiffusion.utils.shepherd_score.score.electrostatic_scoring</a></li>
@@ -501,7 +420,7 @@
 <li class="toctree-l4"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/substituent_builder/index.html">MolecularDiffusion.utils.substituent_builder</a></li>
 <li class="toctree-l4"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/substituent_geometries/index.html">MolecularDiffusion.utils.substituent_geometries</a></li>
 <li class="toctree-l4"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/torch/index.html">MolecularDiffusion.utils.torch</a></li>
-<li class="toctree-l4 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/xyz2mol/index.html">MolecularDiffusion.utils.xyz2mol</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.xyz2mol" class="toctree-checkbox" id="toctree-checkbox-30" name="toctree-checkbox-30" role="switch" type="checkbox"/><label for="toctree-checkbox-30"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l4 has-children"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/xyz2mol/index.html">MolecularDiffusion.utils.xyz2mol</a><input aria-label="Toggle navigation of MolecularDiffusion.utils.xyz2mol" class="toctree-checkbox" id="toctree-checkbox-23" name="toctree-checkbox-23" role="switch" type="checkbox"/><label for="toctree-checkbox-23"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/xyz2mol/converter/index.html">MolecularDiffusion.utils.xyz2mol.converter</a></li>
 <li class="toctree-l5"><a class="reference internal" href="autoapi/MolecularDiffusion/utils/xyz2mol/elements/index.html">MolecularDiffusion.utils.xyz2mol.elements</a></li>
 </ul>
@@ -554,247 +473,77 @@
           </label>
         </div>
         <article role="main" id="furo-main-content">
-          <section class="tex2jax_ignore mathjax_ignore" id="molcraftdiffusion">
+          <section id="molcraftdiffusion">
 <h1>MolCraftDiffusion<a class="headerlink" href="#molcraftdiffusion" title="Link to this heading">¶</a></h1>
-<div class="mc-hero docutils container">
-<p><strong>One modular platform for 3D molecular generation, property prediction, and evaluation.</strong></p>
-<p>MolCraftDiffusion brings <strong>35+ architectures</strong> spanning <strong>8+ computational chemistry domains</strong> behind one Hydra configuration stack and one CLI (<code class="docutils literal notranslate"><span class="pre">MolCraftDiff</span></code>) — so switching paradigms is a single config change rather than a new codebase.</p>
-<p><a class="sd-sphinx-override sd-btn sd-text-wrap sd-btn-primary sd-shadow-sm reference external" href="https://colab.research.google.com/github/pregHosh/MolCraftDiffusion/blob/main/notebooks/01_quickstart_3d_generation.ipynb"><span>Try in Google Colab (Free GPU)</span></a></p>
-<p><a class="sd-sphinx-override sd-btn sd-text-wrap sd-btn-outline-secondary reference internal" href="tutorials/index.html"><span>Browse Tutorials (00–11)</span></a></p>
-<p><a class="sd-sphinx-override sd-btn sd-text-wrap sd-btn-outline-secondary reference internal" href="architectures.html"><span>Explore 35+ Architectures</span></a></p>
-</div>
-<div class="sd-container-fluid sd-sphinx-override sd-mb-4 mc-stats-grid docutils">
-<div class="sd-row sd-row-cols-2 sd-row-cols-xs-2 sd-row-cols-sm-2 sd-row-cols-md-4 sd-row-cols-lg-4 sd-g-3 sd-g-xs-3 sd-g-sm-3 sd-g-md-3 sd-g-lg-3 docutils">
-<div class="sd-col sd-d-flex-row docutils">
-<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-sm mc-stat-card docutils">
-<div class="sd-card-header docutils">
-<p class="sd-card-text"><strong>35+</strong></p>
-</div>
-<div class="sd-card-body docutils">
-<p class="sd-card-text">3D Generative &amp; Predictive Architectures</p>
-</div>
-</div>
-</div>
-<div class="sd-col sd-d-flex-row docutils">
-<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-sm mc-stat-card docutils">
-<div class="sd-card-header docutils">
-<p class="sd-card-text"><strong>65+</strong></p>
-</div>
-<div class="sd-card-body docutils">
-<p class="sd-card-text">Bundled Hydra Task Configs</p>
-</div>
-</div>
-</div>
-<div class="sd-col sd-d-flex-row docutils">
-<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-sm mc-stat-card docutils">
-<div class="sd-card-header docutils">
-<p class="sd-card-text"><strong>8+</strong></p>
-</div>
-<div class="sd-card-body docutils">
-<p class="sd-card-text">Molecular Chemistry Domains</p>
-</div>
-</div>
-</div>
-<div class="sd-col sd-d-flex-row docutils">
-<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-sm mc-stat-card docutils">
-<div class="sd-card-header docutils">
-<p class="sd-card-text"><strong>1 CLI</strong></p>
-</div>
-<div class="sd-card-body docutils">
-<p class="sd-card-text"><code class="docutils literal notranslate"><span class="pre">MolCraftDiff</span></code> + Public MIT Weights</p>
-</div>
-</div>
-</div>
-</div>
-</div>
-<p><a class="reference external" href="https://github.com/pregHosh/MolCraftDiffusion"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Repo-111827?logo=github" /></a>
-<a class="reference external" href="https://pypi.org/project/molcraftdiffusion/"><img alt="PyPI" src="https://img.shields.io/pypi/v/molcraftdiffusion?color=3A94D8" /></a>
-<a class="reference external" href="https://pubs.acs.org/doi/10.1021/jacs.5c19960"><img alt="JACS" src="https://img.shields.io/badge/JACS%202026-10.1021%2Fjacs.5c19960-E5534B" /></a>
-<a class="reference external" href="https://doi.org/10.1039/d6dd00456c"><img alt="Digital Discovery" src="https://img.shields.io/badge/Digital%20Discovery-10.1039%2Fd6dd00456c-3A94D8" /></a>
+<p><strong>One platform for diverse 3D molecular generation workflows.</strong></p>
+<p>MolCraftDiffusion is an open-source framework for building, training, applying, and comparing <strong>3D molecular generative models</strong> in computational chemistry. It supports de novo, property-directed, structure-guided, shape-conditioned, pocket-conditioned, fragment-based, and pharmacophore-driven molecular design.</p>
+<p>The platform unifies data preparation, training and fine-tuning, guided generation, checkpoint handling, and evaluation behind a shared CLI and configuration system. Different generative paradigms can therefore use the same surrounding infrastructure without requiring separate end-to-end codebases. A no-code browser UI, <a class="reference external" href="https://github.com/lcmd-epfl/AutomaticMolCraft">AutomaticMolCraft</a>, is also available for users who prefer not to work from the CLI.</p>
+<p><img alt="Workflow overview" src="_images/overview.png" /></p>
+<p><a class="reference external" href="https://github.com/pregHosh/MolCraftDiffusion"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Repo-black?logo=github" /></a>
+<a class="reference external" href="https://pypi.org/project/molcraftdiffusion/"><img alt="PyPI" src="https://img.shields.io/pypi/v/molcraftdiffusion" /></a>
+<a class="reference external" href="https://chemrxiv.org/engage/chemrxiv/article-details/6909e50fef936fb4a23df237"><img alt="Preprint" src="https://img.shields.io/badge/Preprint-ChemRxiv-blue" /></a>
 <a class="reference external" href="https://zenodo.org/records/19511401"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.19511401.svg" /></a>
-<a class="reference external" href="https://huggingface.co/pregH/MolecularDiffusion"><img alt="Weights" src="https://img.shields.io/badge/Public%20Weights-HuggingFace-F59E0B" /></a>
-<a class="reference external" href="https://github.com/lcmd-epfl/AutomaticMolCraft"><img alt="Web UI" src="https://img.shields.io/badge/Web%20UI-AutomaticMolCraft-7C3AED" /></a></p>
+<a class="reference external" href="https://huggingface.co/pregH/MolecularDiffusion"><img alt="Weights" src="https://img.shields.io/badge/Weights-HuggingFace-yellow" /></a>
+<a class="reference external" href="https://huggingface.co/pregH/MolecularDiffusion"><img alt="Dataset" src="https://img.shields.io/badge/Dataset-HuggingFace-yellow" /></a>
+<a class="reference external" href="https://github.com/lcmd-epfl/AutomaticMolCraft"><img alt="Web UI" src="https://img.shields.io/badge/Web%20UI-AutomaticMolCraft-purple" /></a></p>
+<hr class="docutils" />
+<section id="key-features">
+<h2>Key Features<a class="headerlink" href="#key-features" title="Link to this heading">¶</a></h2>
+<p>MolCraftDiffusion is built around a common task interface, allowing generators with different architectures and conditioning inputs to share the platform infrastructure.</p>
+<ul class="simple">
+<li><p><strong>Data Module</strong> — Preprocess, compile, and manage raw <code class="docutils literal notranslate"><span class="pre">.xyz</span></code> files into unified <code class="docutils literal notranslate"><span class="pre">.db</span></code> (ASE Database) pipelines, and annotate properties.</p></li>
+<li><p><strong>Training &amp; Fine-Tuning Module</strong> — Train or adapt generative models, property regressors, and time-aware guidance models.</p></li>
+<li><p><strong>Broad Generator Coverage</strong> — Apply multiple 3D generation paradigms across de novo and conditioned molecular-design tasks.</p></li>
+<li><p><strong>Generation &amp; Guidance Module</strong> — Generate 3D molecules using a variety of mechanisms:</p>
+<ul>
+<li><p><em>Unconditional Generation</em>: Generate 3D molecules without any specific constraints or guidance.</p></li>
+<li><p><em>Property-Targeted Guidance</em>: Steer generation towards desired properties using Classifier-Free Guidance (CFG), Gradient Guidance (GG), or a hybrid approach.</p></li>
+<li><p><em>Structure-Guided Generation</em>: Perform inpainting (scaffold decoration), outpainting (fragment extension) and SILVR (soft reference steering / fragment merging) with precise 3D geometric constraints.</p></li>
+</ul>
+</li>
+<li><p><strong>Analysis &amp; Evaluation Module</strong> — Assess generated molecules with structural validity metrics, xTB geometry optimisation, RMSD comparisons, and quantum-chemical property calculation or prediction.</p></li>
+</ul>
+</section>
+<hr class="docutils" />
+<section id="web-interface">
+<h2>Web Interface<a class="headerlink" href="#web-interface" title="Link to this heading">¶</a></h2>
+<p>Prefer a browser to the CLI? <a class="reference external" href="https://github.com/lcmd-epfl/AutomaticMolCraft">AutomaticMolCraft</a> is a no-code web UI built on top of MolCraftDiffusion — property-guided generation, structure-guided inpainting/outpainting, training configuration, dataset curation, and linked 2D/3D visualization, served locally via <code class="docutils literal notranslate"><span class="pre">dev.sh</span></code>.</p>
+</section>
 <hr class="docutils" />
 <section id="quick-start">
 <h2>Quick Start<a class="headerlink" href="#quick-start" title="Link to this heading">¶</a></h2>
-<div class="sd-tab-set docutils">
-<input checked="checked" id="sd-tab-item-0" name="sd-tab-set-0" type="radio">
-<label aria-controls="sd-tab-item-0-content" class="sd-tab-label" for="sd-tab-item-0">
-Public MIT Weights (Fastest — Zero Token)</label><div class="sd-tab-content docutils" id="sd-tab-item-0-content">
-<p>Generate 3D molecules in under a minute using our public MIT checkpoints on <a class="reference external" href="https://huggingface.co/pregH/MolecularDiffusion">Hugging Face (<code class="docutils literal notranslate"><span class="pre">pregH/MolecularDiffusion</span></code>)</a> (<code class="docutils literal notranslate"><span class="pre">EDM_geom</span></code>, <code class="docutils literal notranslate"><span class="pre">EDM_qm9</span></code>, <code class="docutils literal notranslate"><span class="pre">EDM_tlgeom_formed_energyscore</span></code>, <code class="docutils literal notranslate"><span class="pre">tabasco_geom</span></code>, <code class="docutils literal notranslate"><span class="pre">adit_geom</span></code>, <code class="docutils literal notranslate"><span class="pre">shepherd</span></code>) — or run directly in <a class="reference external" href="https://colab.research.google.com/github/pregHosh/MolCraftDiffusion/blob/main/notebooks/01_quickstart_3d_generation.ipynb">Google Colab</a>:</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>huggingface-cli<span class="w"> </span>download<span class="w"> </span>pregH/MolecularDiffusion<span class="w"> </span><span class="se">\</span>
-<span class="w">    </span>--include<span class="w"> </span><span class="s2">"models/EDM_geom/*"</span><span class="w"> </span>--local-dir<span class="w"> </span>./pretrained_hf
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="c1"># Train a diffusion model</span>
+MolCraftDiff<span class="w"> </span>train<span class="w"> </span>my_config
 
-MolCraftDiff<span class="w"> </span>generate<span class="w"> </span>docs/cfg_examples/gen_unconditional.yaml<span class="w"> </span><span class="se">\</span>
-<span class="w">    </span><span class="nv">chkpt_directory</span><span class="o">=</span>./pretrained_hf/models/EDM_geom<span class="w"> </span><span class="se">\</span>
-<span class="w">    </span>interference.num_generate<span class="o">=</span><span class="m">20</span><span class="w"> </span><span class="se">\</span>
-<span class="w">    </span>interference.output_path<span class="o">=</span>generated_molecules
+<span class="c1"># Generate molecules</span>
+MolCraftDiff<span class="w"> </span>generate<span class="w"> </span>my_gen_config
 
+<span class="c1"># Analyse outputs</span>
 MolCraftDiff<span class="w"> </span>analyze<span class="w"> </span>metrics<span class="w"> </span>generated_molecules/
 </pre></div>
 </div>
-<p><em>(The expanded multi-architecture <code class="docutils literal notranslate"><span class="pre">MolCraftDiff</span> <span class="pre">zoo</span></code> weights will open publicly alongside our upcoming benchmark paper.)</em></p>
-</div>
-<input id="sd-tab-item-1" name="sd-tab-set-0" type="radio">
-<label aria-controls="sd-tab-item-1-content" class="sd-tab-label" for="sd-tab-item-1">
-Train, Steer &amp; Evaluate from Scratch</label><div class="sd-tab-content docutils" id="sd-tab-item-1-content">
-<p>Prepare your own <code class="docutils literal notranslate"><span class="pre">.xyz</span></code> dataset, train any architecture, steer generation, and evaluate outputs from the same CLI:</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>MolCraftDiff<span class="w"> </span>data<span class="w"> </span>prepare<span class="w"> </span>compile<span class="w"> </span>./raw_xyz/<span class="w"> </span>my_molecules.db
-MolCraftDiff<span class="w"> </span>train<span class="w"> </span>configs/example_diffusion_config.yaml
-MolCraftDiff<span class="w"> </span>generate<span class="w"> </span>docs/cfg_examples/gen_cfg.yaml<span class="w"> </span>interference.num_generate<span class="o">=</span><span class="m">200</span>
-MolCraftDiff<span class="w"> </span>analyze<span class="w"> </span>metrics<span class="w"> </span>generated_molecules/
+<p><strong>No model of your own yet?</strong> The <a class="reference internal" href="model_zoo/index.html"><span class="std std-doc">Model Zoo</span></a> ships pretrained weights, the datasets behind them, and a runnable config for every model on the platform — so you can generate molecules before training anything:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>MolCraftDiff<span class="w"> </span>zoo<span class="w"> </span>list<span class="w">                        </span><span class="c1"># see what is available</span>
+MolCraftDiff<span class="w"> </span>zoo<span class="w"> </span>fetch<span class="w"> </span>--model<span class="w"> </span>kgdiff
+MolCraftDiff<span class="w"> </span>generate<span class="w"> </span>examples/kgdiff_generate.yaml
 </pre></div>
 </div>
-</div>
-</div>
-</section>
-<hr class="docutils" />
-<section id="real-3d-chemistry-across-every-domain">
-<h2>Real 3D Chemistry Across Every Domain<a class="headerlink" href="#real-3d-chemistry-across-every-domain" title="Link to this heading">¶</a></h2>
-<figure class="align-center" id="id1">
-<a class="reference internal image-reference" href="_images/platform_domains_banner.png"><img alt="Real 3D molecular structures across MolCraftDiffusion domains" src="_images/platform_domains_banner.png" style="width: 100%;" />
-</a>
-<figcaption>
-<p><span class="caption-text">Every domain runs on the same Hydra configuration stack and CLI — from de novo 3D molecules and protein pockets to metal complexes, conformers, transition states, and spectra elucidation.</span><a class="headerlink" href="#id1" title="Link to this image">¶</a></p>
-</figcaption>
-</figure>
-<div class="sd-container-fluid sd-sphinx-override sd-mb-4 docutils">
-<div class="sd-row sd-row-cols-1 sd-row-cols-xs-1 sd-row-cols-sm-2 sd-row-cols-md-3 sd-row-cols-lg-3 sd-g-3 sd-g-xs-3 sd-g-sm-3 sd-g-md-3 sd-g-lg-3 docutils">
-<div class="sd-col sd-d-flex-row docutils">
-<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-sm sd-card-hover mc-domain-card docutils">
-<div class="sd-card-body docutils">
-<div class="sd-card-title sd-font-weight-bold docutils">
-De Novo &amp; Bond-Explicit 3D</div>
-<p class="sd-card-text">Continuous 3D diffusion, flow matching, latent diffusion, and explicit 5-class bond <code class="docutils literal notranslate"><span class="pre">graph3d</span></code> generation.</p>
-</div>
-<div class="sd-card-footer docutils">
-<p class="sd-card-text"><code class="docutils literal notranslate"><span class="pre">EDM</span></code> · <code class="docutils literal notranslate"><span class="pre">TABASCO</span></code> · <code class="docutils literal notranslate"><span class="pre">FlowMol3</span></code> · <code class="docutils literal notranslate"><span class="pre">MiDi</span></code> · <code class="docutils literal notranslate"><span class="pre">JODO</span></code> · <code class="docutils literal notranslate"><span class="pre">Morph</span></code></p>
-</div>
-<a class="sd-stretched-link sd-hide-link-text reference internal" href="tutorials/01_training_diffusion.html"><span class="doc">Tutorial 1: Training a Diffusion &amp; Generative Model</span></a></div>
-</div>
-<div class="sd-col sd-d-flex-row docutils">
-<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-sm sd-card-hover mc-domain-card docutils">
-<div class="sd-card-body docutils">
-<div class="sd-card-title sd-font-weight-bold docutils">
-Structure-Based Drug Design</div>
-<p class="sd-card-text">Generate 3D ligands directly inside protein pockets with built-in AutoDock Vina, PoseBusters, and bias audits.</p>
-</div>
-<div class="sd-card-footer docutils">
-<p class="sd-card-text"><code class="docutils literal notranslate"><span class="pre">DiffSBDD</span></code> · <code class="docutils literal notranslate"><span class="pre">KGDiff</span></code> · <code class="docutils literal notranslate"><span class="pre">IPDiff</span></code> · <code class="docutils literal notranslate"><span class="pre">DiffDec</span></code> · <code class="docutils literal notranslate"><span class="pre">EnsCond</span></code></p>
-</div>
-<a class="sd-stretched-link sd-hide-link-text reference internal" href="tutorials/11_zoo_and_multi_arch.html"><span class="doc">Tutorial 11: Model Zoo &amp; Multi-Architecture Workflows</span></a></div>
-</div>
-<div class="sd-col sd-d-flex-row docutils">
-<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-sm sd-card-hover mc-domain-card docutils">
-<div class="sd-card-body docutils">
-<div class="sd-card-title sd-font-weight-bold docutils">
-Ligand-Based &amp; Metal Complexes</div>
-<p class="sd-card-text">Condition on 3D shapes, electrostatics, pharmacophores, fragment linkers, or transition-metal coordination centers.</p>
-</div>
-<div class="sd-card-footer docutils">
-<p class="sd-card-text"><code class="docutils literal notranslate"><span class="pre">ShEPhERD</span></code> · <code class="docutils literal notranslate"><span class="pre">ShEPhERD</span> <span class="pre">2</span></code> · <code class="docutils literal notranslate"><span class="pre">DiffLinker</span></code> · <code class="docutils literal notranslate"><span class="pre">LigandDiff</span></code></p>
-</div>
-<a class="sd-stretched-link sd-hide-link-text reference internal" href="tutorials/11_zoo_and_multi_arch.html"><span class="doc">Tutorial 11: Model Zoo &amp; Multi-Architecture Workflows</span></a></div>
-</div>
-<div class="sd-col sd-d-flex-row docutils">
-<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-sm sd-card-hover mc-domain-card docutils">
-<div class="sd-card-body docutils">
-<div class="sd-card-title sd-font-weight-bold docutils">
-3D Conformers &amp; Transition States</div>
-<p class="sd-card-text">Sample 3D conformer ensembles from 2D graphs or locate 3D reaction transition states from reactant/product pairs.</p>
-</div>
-<div class="sd-card-footer docutils">
-<p class="sd-card-text"><code class="docutils literal notranslate"><span class="pre">LoQI</span></code> · <code class="docutils literal notranslate"><span class="pre">ET-Flow</span></code> · <code class="docutils literal notranslate"><span class="pre">React-OT</span></code> · <code class="docutils literal notranslate"><span class="pre">OA-ReactDiff</span></code> · <code class="docutils literal notranslate"><span class="pre">GoFlow</span></code></p>
-</div>
-<a class="sd-stretched-link sd-hide-link-text reference internal" href="tutorials/11_zoo_and_multi_arch.html"><span class="doc">Tutorial 11: Model Zoo &amp; Multi-Architecture Workflows</span></a></div>
-</div>
-<div class="sd-col sd-d-flex-row docutils">
-<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-sm sd-card-hover mc-domain-card docutils">
-<div class="sd-card-body docutils">
-<div class="sd-card-title sd-font-weight-bold docutils">
-Spectra-Guided Structure Elucidation</div>
-<p class="sd-card-text">Elucidate 3D molecular geometries and connectivity directly from measured IR, Raman, UV-Vis, or 1D NMR spectra.</p>
-</div>
-<div class="sd-card-footer docutils">
-<p class="sd-card-text"><code class="docutils literal notranslate"><span class="pre">DiffSpectra</span></code> · <code class="docutils literal notranslate"><span class="pre">ChefNMR</span></code></p>
-</div>
-<a class="sd-stretched-link sd-hide-link-text reference internal" href="tutorials/11_zoo_and_multi_arch.html"><span class="doc">Tutorial 11: Model Zoo &amp; Multi-Architecture Workflows</span></a></div>
-</div>
-<div class="sd-col sd-d-flex-row docutils">
-<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-sm sd-card-hover mc-domain-card docutils">
-<div class="sd-card-body docutils">
-<div class="sd-card-title sd-font-weight-bold docutils">
-Property Prediction &amp; Guidance</div>
-<p class="sd-card-text">Train 3D regressors, self-supervised SSL3D backbones, and time-aware guidance models for inverse design.</p>
-</div>
-<div class="sd-card-footer docutils">
-<p class="sd-card-text"><code class="docutils literal notranslate"><span class="pre">EGNN</span></code> · <code class="docutils literal notranslate"><span class="pre">eSEN</span></code> · <code class="docutils literal notranslate"><span class="pre">Equiformer</span></code> · <code class="docutils literal notranslate"><span class="pre">3DMol</span></code> · <code class="docutils literal notranslate"><span class="pre">SSL3D</span></code></p>
-</div>
-<a class="sd-stretched-link sd-hide-link-text reference internal" href="tutorials/02_training_regressor.html"><span class="doc">Tutorial 2: Training a Property Predictor (Regressor / Classifier)</span></a></div>
-</div>
-</div>
+<p>Ready-to-use template configuration files for common workflows are listed in <a class="reference internal" href="config_templates.html"><span class="std std-doc">Configuration Templates</span></a>, with the full packaged Hydra defaults under <code class="docutils literal notranslate"><span class="pre">src/MolecularDiffusion/configs/</span></code>. Copy the relevant file, fill in your paths, and run:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="c1"># Example: unconditional generation with the template</span>
+cp<span class="w"> </span>docs/cfg_examples/gen_unconditional.yaml<span class="w"> </span>my_gen.yaml
+<span class="c1"># edit my_gen.yaml → set chkpt_directory</span>
+MolCraftDiff<span class="w"> </span>generate<span class="w"> </span>my_gen
+</pre></div>
 </div>
 </section>
 <hr class="docutils" />
-<section id="platform-architecture">
-<h2>Platform Architecture<a class="headerlink" href="#platform-architecture" title="Link to this heading">¶</a></h2>
-<figure class="align-center" id="id2">
-<a class="reference internal image-reference" href="_images/overview.png"><img alt="MolCraftDiffusion end-to-end platform architecture" src="_images/overview.png" style="width: 100%;" />
-</a>
-<figcaption>
-<p><span class="caption-text">Four-stage modular pipeline: unified <code class="docutils literal notranslate"><span class="pre">pointcloud</span></code> / <code class="docutils literal notranslate"><span class="pre">pyg</span></code> / <code class="docutils literal notranslate"><span class="pre">graph3d</span></code> data layer, pluggable Hydra tasks on a shared training engine, steerable inference &amp; sweeps, and automated 3D/QC evaluation.</span><a class="headerlink" href="#id2" title="Link to this image">¶</a></p>
-</figcaption>
-</figure>
-<div class="sd-container-fluid sd-sphinx-override sd-mb-4 docutils">
-<div class="sd-row sd-row-cols-1 sd-row-cols-xs-1 sd-row-cols-sm-2 sd-row-cols-md-2 sd-row-cols-lg-2 sd-g-3 sd-g-xs-3 sd-g-sm-3 sd-g-md-3 sd-g-lg-3 docutils">
-<div class="sd-col sd-d-flex-row docutils">
-<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-sm sd-card-hover docutils">
-<div class="sd-card-body docutils">
-<div class="sd-card-title sd-font-weight-bold docutils">
-Unified Data Representations</div>
-<p class="sd-card-text">Three native representations (<code class="docutils literal notranslate"><span class="pre">pointcloud</span></code>, <code class="docutils literal notranslate"><span class="pre">pyg</span></code>, <code class="docutils literal notranslate"><span class="pre">graph3d</span></code>) with ASE <code class="docutils literal notranslate"><span class="pre">.db</span></code> storage, automatic <code class="docutils literal notranslate"><span class="pre">.pt</span></code> caching, formal charges, and 5-class bond orders.</p>
-</div>
-<a class="sd-stretched-link sd-hide-link-text reference internal" href="tutorials/00_data_preparation.html"><span class="doc">Tutorial 0: Data Preparation &amp; Management</span></a></div>
-</div>
-<div class="sd-col sd-d-flex-row docutils">
-<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-sm sd-card-hover docutils">
-<div class="sd-card-body docutils">
-<div class="sd-card-title sd-font-weight-bold docutils">
-Steerable Generation &amp; Sweeps</div>
-<p class="sd-card-text">Steer any compatible generator without retraining via CFG, Gradient Guidance, Bandpass CFG, Inpainting, Outpainting, SILVR, and <code class="docutils literal notranslate"><span class="pre">generate-sweep</span></code>.</p>
-</div>
-<a class="sd-stretched-link sd-hide-link-text reference internal" href="tutorials/07_property_directed.html"><span class="doc">Tutorial 7: Property-Directed Generation</span></a></div>
-</div>
-<div class="sd-col sd-d-flex-row docutils">
-<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-sm sd-card-hover docutils">
-<div class="sd-card-body docutils">
-<div class="sd-card-title sd-font-weight-bold docutils">
-Automated Evaluation Suite</div>
-<p class="sd-card-text">Built-in 3D validity &amp; PoseBusters metrics, GFN1/2-xTB optimization and electronic descriptors, AutoDock Vina docking, xyz2mol, and SOAP/SSL3D featurization.</p>
-</div>
-<a class="sd-stretched-link sd-hide-link-text reference internal" href="tutorials/09_analyze.html"><span class="doc">Tutorial 9: Analyse Module - 3D Molecular Structure Analysis</span></a></div>
-</div>
-<div class="sd-col sd-d-flex-row docutils">
-<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-sm sd-card-hover docutils">
-<div class="sd-card-body docutils">
-<div class="sd-card-title sd-font-weight-bold docutils">
-Ecosystem: Web UI &amp; Agentic Design</div>
-<p class="sd-card-text">Prefer a browser? <strong>AutomaticMolCraft</strong> wraps MolCraftDiffusion in a no-code local web app — and <strong>Solitarius</strong> connects it into agentic molecular inverse design.</p>
-</div>
-<a class="sd-stretched-link sd-hide-link-text reference external" href="https://github.com/lcmd-epfl/AutomaticMolCraft"><span>https://github.com/lcmd-epfl/AutomaticMolCraft</span></a></div>
-</div>
-</div>
-</div>
-</section>
-<hr class="docutils" />
-<section id="documentation-map">
-<h2>Documentation Map<a class="headerlink" href="#documentation-map" title="Link to this heading">¶</a></h2>
+<section id="contents">
+<h2>Contents<a class="headerlink" href="#contents" title="Link to this heading">¶</a></h2>
 <div class="toctree-wrapper compound">
 <p class="caption" role="heading"><span class="caption-text">Getting Started</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="installation.html">Installation</a></li>
 <li class="toctree-l1"><a class="reference internal" href="architectures.html">Model Architectures</a></li>
-<li class="toctree-l1"><a class="reference internal" href="config_templates.html">Configuration Templates</a></li>
 </ul>
 </div>
 <div class="toctree-wrapper compound">
@@ -807,15 +556,31 @@ Ecosystem: Web UI &amp; Agentic Design</div>
 </ul>
 </div>
 <div class="toctree-wrapper compound">
-<p class="caption" role="heading"><span class="caption-text">Tutorials &amp; Guides</span></p>
+<p class="caption" role="heading"><span class="caption-text">Tutorials</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="tutorials/index.html">Tutorials</a></li>
-<li class="toctree-l1"><a class="reference internal" href="workflows/index.html">Workflows</a></li>
+</ul>
+</div>
+<div class="toctree-wrapper compound">
+<p class="caption" role="heading"><span class="caption-text">Applications</span></p>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="applications/index.html">Applications</a></li>
 </ul>
 </div>
 <div class="toctree-wrapper compound">
-<p class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<p class="caption" role="heading"><span class="caption-text">Workflows</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="workflows/index.html">Workflows</a></li>
+</ul>
+</div>
+<div class="toctree-wrapper compound">
+<p class="caption" role="heading"><span class="caption-text">Configuration Templates</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="config_templates.html">Configuration Templates</a></li>
+</ul>
+</div>
+<div class="toctree-wrapper compound">
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="api.html">API Reference</a></li>
 </ul>
@@ -825,8 +590,8 @@ Ecosystem: Web UI &amp; Agentic Design</div>
 <section id="citation">
 <h2>Citation<a class="headerlink" href="#citation" title="Link to this heading">¶</a></h2>
 <p>If you use MolCraftDiffusion in your research, please cite:</p>
-<p><a class="reference external" href="https://pubs.acs.org/doi/10.1021/jacs.5c19960"><img alt="DOI" src="https://img.shields.io/badge/DOI-10.1021/jacs.5c19960-E5534B" /></a>
-<a class="reference external" href="https://pubs.acs.org/doi/10.1021/jacs.5c19960">Modular Framework for 3D Molecular Generation in Computational Chemistry Applications</a>, <em>Journal of the American Chemical Society</em>, 2026.</p>
+<p><a class="reference external" href="https://pubs.acs.org/doi/10.1021/jacs.5c19960"><img alt="DOI" src="https://img.shields.io/badge/DOI-10.1021/jacs.5c19960-red" /></a></p>
+<p><a class="reference external" href="https://pubs.acs.org/doi/10.1021/jacs.5c19960">Modular Framework for 3D Molecular Generation in Computational Chemistry Applications</a>, <em>Journal of the American Chemical Society</em>, 2026.</p>
 <div class="highlight-bibtex notranslate"><div class="highlight"><pre><span></span><span class="nc">@article</span><span class="p">{</span><span class="nl">worakul_modular_2026</span><span class="p">,</span>
 <span class="w">	</span><span class="na">title</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{Modular {Framework} for {3D} {Molecular} {Generation} in {Computational} {Chemistry} {Applications}}</span><span class="p">,</span>
 <span class="w">	</span><span class="na">url</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{https://pubs.acs.org/doi/10.1021/jacs.5c19960}</span><span class="p">,</span>
@@ -839,42 +604,16 @@ Ecosystem: Web UI &amp; Agentic Design</div>
 <span class="p">}</span>
 </pre></div>
 </div>
-<p>Related papers:</p>
-<p><a class="reference external" href="https://doi.org/10.1039/d6dd00456c"><img alt="DOI" src="https://img.shields.io/badge/DOI-10.1039/d6dd00456c-3A94D8" /></a>
-<a class="reference external" href="https://doi.org/10.1039/d6dd00456c">A Diffusion Framework for Geometrically Valid and Practically Viable 3D Molecular Generation</a>, <em>Digital Discovery</em>, 2026.</p>
+<p>Related paper:</p>
+<p><a class="reference external" href="https://chemrxiv.org/doi/full/10.26434/chemrxiv.15005231/v1"><img alt="DOI" src="https://img.shields.io/badge/DOI-10.26434/chemrxiv.15005231/v1-red" /></a></p>
+<p><a class="reference external" href="https://chemrxiv.org/doi/full/10.26434/chemrxiv.15005231/v1">A Diffusion Framework for Geometrically Valid and Practically Viable 3D Molecular Generation</a>.</p>
 <div class="highlight-bibtex notranslate"><div class="highlight"><pre><span></span><span class="nc">@article</span><span class="p">{</span><span class="nl">worakul_diffusion_2026</span><span class="p">,</span>
-<span class="w">	</span><span class="na">title</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{A diffusion framework for geometrically valid and practically viable 3D molecular generation}</span><span class="p">,</span>
-<span class="w">	</span><span class="na">url</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{https://doi.org/10.1039/d6dd00456c}</span><span class="p">,</span>
-<span class="w">	</span><span class="na">doi</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{10.1039/d6dd00456c}</span><span class="p">,</span>
-<span class="w">	</span><span class="na">journal</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{Digital Discovery}</span><span class="p">,</span>
-<span class="w">	</span><span class="na">publisher</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{Royal Society of Chemistry (RSC)}</span><span class="p">,</span>
+<span class="w">	</span><span class="na">title</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{A {Diffusion} {Framework} for {Geometrically} {Valid} and {Practically} {Viable} {3D} {Molecular} {Generation}}</span><span class="p">,</span>
+<span class="w">	</span><span class="na">url</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{https://chemrxiv.org/doi/full/10.26434/chemrxiv.15005231/v1}</span><span class="p">,</span>
+<span class="w">	</span><span class="na">doi</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{10.26434/chemrxiv.15005231/v1}</span><span class="p">,</span>
+<span class="w">	</span><span class="na">publisher</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{American Chemical Society (ACS)}</span><span class="p">,</span>
 <span class="w">	</span><span class="na">author</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{Worakul, Thanapat and Corminboeuf, Clémence}</span><span class="p">,</span>
-<span class="w">	</span><span class="na">year</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{2026}</span><span class="p">,</span>
-<span class="p">}</span>
-</pre></div>
-</div>
-<p><a class="reference external" href="https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15008080/v1"><img alt="DOI" src="https://img.shields.io/badge/ChemRxiv-10.26434/chemrxiv.15008080/v1-7C3AED" /></a>
-<a class="reference external" href="https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15008080/v1">AutomaticMolCraft: A Web Interface for 3D Molecular Generation, Dataset Curation, and Structure–Property Analysis</a>, <em>ChemRxiv</em>, 2026.</p>
-<div class="highlight-bibtex notranslate"><div class="highlight"><pre><span></span><span class="nc">@article</span><span class="p">{</span><span class="nl">worakul_automaticmolcraft_2026</span><span class="p">,</span>
-<span class="w">	</span><span class="na">title</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{AutomaticMolCraft: A Web Interface for 3D Molecular Generation, Dataset Curation, and Structure--Property Analysis}</span><span class="p">,</span>
-<span class="w">	</span><span class="na">url</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15008080/v1}</span><span class="p">,</span>
-<span class="w">	</span><span class="na">doi</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{10.26434/chemrxiv.15008080/v1}</span><span class="p">,</span>
-<span class="w">	</span><span class="na">publisher</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{ChemRxiv}</span><span class="p">,</span>
-<span class="w">	</span><span class="na">author</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{Worakul, Thanapat and Cuellar, Osvaldo Hernandez and Corminboeuf, Clémence}</span><span class="p">,</span>
-<span class="w">	</span><span class="na">month</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="nv">aug</span><span class="p">,</span>
-<span class="w">	</span><span class="na">year</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{2026}</span><span class="p">,</span>
-<span class="p">}</span>
-</pre></div>
-</div>
-<p><a class="reference external" href="https://chemrxiv.org/doi/full/10.26434/chemrxiv.15005834/v2"><img alt="DOI" src="https://img.shields.io/badge/ChemRxiv-10.26434/chemrxiv.15005834/v2-1F9D7A" /></a>
-<a class="reference external" href="https://chemrxiv.org/doi/full/10.26434/chemrxiv.15005834/v2">Solitarius: An Agentic Architecture for Computer-aided Molecular Inverse Design</a>, <em>ChemRxiv</em>, 2026.</p>
-<div class="highlight-bibtex notranslate"><div class="highlight"><pre><span></span><span class="nc">@article</span><span class="p">{</span><span class="nl">worakul_solitarius_2026</span><span class="p">,</span>
-<span class="w">	</span><span class="na">title</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{Solitarius: An Agentic Architecture for Computer-aided Molecular Inverse Design}</span><span class="p">,</span>
-<span class="w">	</span><span class="na">url</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{https://chemrxiv.org/doi/full/10.26434/chemrxiv.15005834/v2}</span><span class="p">,</span>
-<span class="w">	</span><span class="na">doi</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{10.26434/chemrxiv.15005834/v2}</span><span class="p">,</span>
-<span class="w">	</span><span class="na">publisher</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{ChemRxiv}</span><span class="p">,</span>
-<span class="w">	</span><span class="na">author</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{Worakul, Thanapat and Corminboeuf, Clémence}</span><span class="p">,</span>
-<span class="w">	</span><span class="na">month</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="nv">jul</span><span class="p">,</span>
+<span class="w">	</span><span class="na">month</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="nv">jun</span><span class="p">,</span>
 <span class="w">	</span><span class="na">year</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{2026}</span><span class="p">,</span>
 <span class="p">}</span>
 </pre></div>
@@ -901,7 +640,7 @@ Ecosystem: Web UI &amp; Agentic Design</div>
         <div class="bottom-of-page">
           <div class="left-details">
             <div class="copyright">
-                Copyright &#169; 2025-2026, pregHosh
+                Copyright &#169; 2025, pregHosh
             </div>
             Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
             
@@ -945,10 +684,10 @@ Ecosystem: Web UI &amp; Agentic Design</div>
           <div class="toc-tree">
             <ul>
 <li><a class="reference internal" href="#">MolCraftDiffusion</a><ul>
+<li><a class="reference internal" href="#key-features">Key Features</a></li>
+<li><a class="reference internal" href="#web-interface">Web Interface</a></li>
 <li><a class="reference internal" href="#quick-start">Quick Start</a></li>
-<li><a class="reference internal" href="#real-3d-chemistry-across-every-domain">Real 3D Chemistry Across Every Domain</a></li>
-<li><a class="reference internal" href="#platform-architecture">Platform Architecture</a></li>
-<li><a class="reference internal" href="#documentation-map">Documentation Map</a><ul>
+<li><a class="reference internal" href="#contents">Contents</a><ul>
 </ul>
 </li>
 <li><a class="reference internal" href="#citation">Citation</a></li>
