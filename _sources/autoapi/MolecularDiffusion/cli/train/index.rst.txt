@@ -27,11 +27,10 @@ Functions
 
    MolecularDiffusion.cli.train.engine_wrapper
    MolecularDiffusion.cli.train.evaluate_and_save
-   MolecularDiffusion.cli.train.evaluate_and_save
-   MolecularDiffusion.cli.train.is_rank_zero
    MolecularDiffusion.cli.train.lightning_wrapper
    MolecularDiffusion.cli.train.load_weights
    MolecularDiffusion.cli.train.log_hyperparameters
+   MolecularDiffusion.cli.train.resolve_lightning_precision
    MolecularDiffusion.cli.train.train
    MolecularDiffusion.cli.train.train_main
 
@@ -46,17 +45,7 @@ Module Contents
 
 .. py:function:: evaluate_and_save(i, solver, task_module, trainer_module, logger_module, versioned_ckpt_path, use_amp, **kwargs)
 
-   Helper to run evaluation and save checkpoints.
-
-
-.. py:function:: evaluate_and_save(i, solver, task_module, trainer_module, logger_module, versioned_ckpt_path, use_amp, **kwargs)
-
    Run evaluation for any task type — routing is handled by TASK_REGISTRY inside evaluate().
-
-
-.. py:function:: is_rank_zero()
-
-   Check if current process is rank zero.
 
 
 .. py:function:: lightning_wrapper(task_module, data_module, trainer_module, logger_module, engine_cfg, ckpt_path=None, monitor_metric=None, monitor_mode=None, model_config=None, load_weights_from=None, **kwargs)
@@ -85,6 +74,15 @@ Module Contents
 .. py:function:: log_hyperparameters(object_dict: dict)
 
    Log hyperparameters for debugging.
+
+
+.. py:function:: resolve_lightning_precision(value)
+
+   Map the ``precision`` setting to what ``pl.Trainer`` expects.
+
+   Platform spellings (32, 16, "bf16") map as before and Lightning's own names
+   ("bf16-mixed", "64-true", ...) pass through. Anything else used to fall back
+   to fp32 silently; it still does, but now says so.
 
 
 .. py:function:: train(cfg: omegaconf.DictConfig) -> Tuple[Dict[str, Any], Dict[str, Any]]

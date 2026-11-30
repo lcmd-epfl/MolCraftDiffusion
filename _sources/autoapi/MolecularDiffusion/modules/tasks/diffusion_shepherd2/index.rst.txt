@@ -1,0 +1,15 @@
+MolecularDiffusion.modules.tasks.diffusion_shepherd2
+====================================================
+
+.. py:module:: MolecularDiffusion.modules.tasks.diffusion_shepherd2
+
+.. autoapi-nested-parse::
+
+   Alias of ``MolecularDiffusion.modules.tasks.conditional.shepherd2``.
+
+   The module moved into ``tasks/conditional/``. This path keeps working: it is the same
+   module object, so imports, ``_target_`` strings and checkpoints written against
+   the old path still resolve.
+
+
+
